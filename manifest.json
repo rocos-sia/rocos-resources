@@ -3,8 +3,8 @@
   "specification": "https://rocos-sia.feishu.cn/wiki/Wj2IwOm8BiYslfkxImicRpArn6g",
   "summary": {
     "resource_count": 13,
-    "file_count": 94,
-    "total_size_bytes": 24090201,
+    "file_count": 102,
+    "total_size_bytes": 28301076,
     "resource_types": {
       "config_template": 5,
       "device": 2,
@@ -22,7 +22,7 @@
       "hardware_config": 3,
       "license": 1,
       "master_config": 4,
-      "mesh": 34,
+      "mesh": 42,
       "mjcf": 5,
       "robot_config": 3,
       "simulation_config": 2,
@@ -102,7 +102,7 @@
       "path": "config/robots/talon",
       "entrypoint": "config/robots/talon/robot.yaml",
       "readme": "config/robots/talon/README.md",
-      "file_count": 19
+      "file_count": 27
     },
     {
       "id": "config/robots/techsoft_tb6_r3",
@@ -459,8 +459,8 @@
       "path": "config/robots/talon/README.md",
       "type": "documentation",
       "format": "md",
-      "size_bytes": 1992,
-      "sha256": "9f0f9a9d3c44f64454e6f0f36cec360f35d6d81dbaf2847ecabc2fc2fec9e3d8",
+      "size_bytes": 2479,
+      "sha256": "b42af68ea24adc756ffcdee4a841300f7a81a0a080fc505a2bd3bba5a5601445",
       "resource": "config/robots/talon"
     },
     {
@@ -504,11 +504,27 @@
       "resource": "config/robots/talon"
     },
     {
+      "path": "config/robots/talon/meshes/base_link.glb",
+      "type": "mesh",
+      "format": "glb",
+      "size_bytes": 544692,
+      "sha256": "a9b781850a01f7dfbb8dfb35b158ad53ae3d7a578423bb91c59fc38d54149f93",
+      "resource": "config/robots/talon"
+    },
+    {
       "path": "config/robots/talon/meshes/link_1.STL",
       "type": "mesh",
       "format": "stl",
       "size_bytes": 541184,
       "sha256": "52a1685cec9b109e7f080bf31675b50c2ef7efdf1af9fa5610dcd1ed38149e52",
+      "resource": "config/robots/talon"
+    },
+    {
+      "path": "config/robots/talon/meshes/link_1.glb",
+      "type": "mesh",
+      "format": "glb",
+      "size_bytes": 554920,
+      "sha256": "5492b5e5f93fc05b3c843d16b654828a29ba2102f5573b1116b9835f26ad202c",
       "resource": "config/robots/talon"
     },
     {
@@ -520,11 +536,27 @@
       "resource": "config/robots/talon"
     },
     {
+      "path": "config/robots/talon/meshes/link_2.glb",
+      "type": "mesh",
+      "format": "glb",
+      "size_bytes": 673160,
+      "sha256": "cfa140fe20c5b7a8696b88c0cb173a717782439db105a96729556dd9d10bea2e",
+      "resource": "config/robots/talon"
+    },
+    {
       "path": "config/robots/talon/meshes/link_3.STL",
       "type": "mesh",
       "format": "stl",
       "size_bytes": 650084,
       "sha256": "f7d31b432c6e0f44b038e5e97f5b332a68ac6ccfd77a8690332c92d695790e02",
+      "resource": "config/robots/talon"
+    },
+    {
+      "path": "config/robots/talon/meshes/link_3.glb",
+      "type": "mesh",
+      "format": "glb",
+      "size_bytes": 494564,
+      "sha256": "775f034583709f81f0d5bf4c14ea370c5e8517503fb4bd07da75a66fbf7d8d11",
       "resource": "config/robots/talon"
     },
     {
@@ -536,11 +568,27 @@
       "resource": "config/robots/talon"
     },
     {
+      "path": "config/robots/talon/meshes/link_4.glb",
+      "type": "mesh",
+      "format": "glb",
+      "size_bytes": 634852,
+      "sha256": "cad95d5bc1a7ab0d5cf8a77559f276ab74c6681fd70a57e843456afcfd6042b9",
+      "resource": "config/robots/talon"
+    },
+    {
       "path": "config/robots/talon/meshes/link_5.STL",
       "type": "mesh",
       "format": "stl",
       "size_bytes": 617984,
       "sha256": "e86834bb367697b5a11362b388acad8fa2cd141df9a21c8b3d802dae9583b605",
+      "resource": "config/robots/talon"
+    },
+    {
+      "path": "config/robots/talon/meshes/link_5.glb",
+      "type": "mesh",
+      "format": "glb",
+      "size_bytes": 481336,
+      "sha256": "65f2c30a82d5831f4650f9858100c9d1ef5d42207a4582ff0fbc123b838c9001",
       "resource": "config/robots/talon"
     },
     {
@@ -552,11 +600,27 @@
       "resource": "config/robots/talon"
     },
     {
+      "path": "config/robots/talon/meshes/link_6.glb",
+      "type": "mesh",
+      "format": "glb",
+      "size_bytes": 605204,
+      "sha256": "7a8a39ffdcd2c3c3e8876414d03728c4de7852e8df6ce8b3e5b4b96521ea0fae",
+      "resource": "config/robots/talon"
+    },
+    {
       "path": "config/robots/talon/meshes/link_7.STL",
       "type": "mesh",
       "format": "stl",
       "size_bytes": 247784,
       "sha256": "7ca42585fb92cbdcf2191bd8c5e3a2a7528d7c4ca3d468b8ceec7da0b36a0d43",
+      "resource": "config/robots/talon"
+    },
+    {
+      "path": "config/robots/talon/meshes/link_7.glb",
+      "type": "mesh",
+      "format": "glb",
+      "size_bytes": 221660,
+      "sha256": "f53adf81d118b89339ce104f1874ac6dc1283f95f28ff1056c1c5c44be25e1af",
       "resource": "config/robots/talon"
     },
     {
@@ -596,7 +660,7 @@
       "type": "urdf",
       "format": "urdf",
       "size_bytes": 9274,
-      "sha256": "e20cf10bd4a5c6a5e4df475bbbaac85da7a29b6f48b321462ef1dd51c5845217",
+      "sha256": "7b46b742618ebe190752d08a9470f93c81deb7f10dcbf8144c67f7ee914c3b68",
       "resource": "config/robots/talon"
     },
     {
