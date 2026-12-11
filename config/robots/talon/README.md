@@ -27,7 +27,7 @@
 
 URDF 使用 `package://self_robot_description/meshes/...` 引用本型号 mesh；visual 使用 `.glb`，collision 保留原 `.STL`。GLB 使用 glTF 标准 Y-up 坐标约定，由支持 GLB 的 URDF 查看器转换到 URDF Z-up。保持整个目录一起复制。硬件 PDO 名称及 ENI 对应已有总线资料，现场工程应选取与实际设备一致的配置。
 
-MJCF 与 URDF 为两份已有模型表达，部分限位和仿真伺服参数不同，本次按原样保存。实测零点、运动学和动力学参数进入对应设备档案，不写回通用型号目录。
+MJCF 与 URDF 的七轴位置限位统一，仿真伺服参数保留。MJCF 物理步长为 1 ms，连杆使用独立的地面碰撞几何体。实测零点、运动学和动力学参数进入对应设备档案，不写回通用型号目录。
 
 ## 来源
 

@@ -14,4 +14,4 @@ rocos_mujoco_sim --config config/robots/talon/mjcf/mujoco.yaml
 
 Talon 的 [robot.yaml](../robot.yaml) 当前选择 ECM。若让 App 连接此仿真器，需要通过 rocos-cfg 配置 `master_type: mujoco` 和对应 App 连接参数，并让 ID/周期一致；仅启动本目录的仿真器不会自动更改 App 入口。
 
-保留原有 MJCF 参数。MJCF 的关节范围和位置伺服增益不等同于 URDF/hardware 的所有限制，新增实测结果应放到设备档案。
+MJCF 关节范围与 URDF/hardware 的七轴位置限位一致，控制目标范围同关节范围；物理步长为 0.001 s。每个连杆有独立的碰撞 geom（group 3，复用原 STL 的凸包），与地面/环境接触；不启用未验证的连杆间自碰撞。位置伺服增益保留，速度/力矩限制仍由控制器负责，碰撞约束不是物理安全保证。新增实测结果应放到设备档案。

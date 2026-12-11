@@ -4,7 +4,7 @@
   "summary": {
     "resource_count": 13,
     "file_count": 102,
-    "total_size_bytes": 28301076,
+    "total_size_bytes": 28301822,
     "resource_types": {
       "config_template": 5,
       "device": 2,
@@ -459,8 +459,8 @@
       "path": "config/robots/talon/README.md",
       "type": "documentation",
       "format": "md",
-      "size_bytes": 2479,
-      "sha256": "b42af68ea24adc756ffcdee4a841300f7a81a0a080fc505a2bd3bba5a5601445",
+      "size_bytes": 2513,
+      "sha256": "e50d0a877cbc724b081a3ff9eb86e234912b8f3683d0b4434a0ac39e1f5c6a22",
       "resource": "config/robots/talon"
     },
     {
@@ -627,8 +627,8 @@
       "path": "config/robots/talon/mjcf/README.md",
       "type": "documentation",
       "format": "md",
-      "size_bytes": 967,
-      "sha256": "a4c55dd7c11046f1c68f592fdf12f5d1059e91292f6d73f09c048d52c8b71d38",
+      "size_bytes": 1234,
+      "sha256": "2df6c4890208dc737854eeb202ac48b932cadf20d38fef6f28085fd84bae88b3",
       "resource": "config/robots/talon"
     },
     {
@@ -643,16 +643,16 @@
       "path": "config/robots/talon/mjcf/scene.xml",
       "type": "mjcf",
       "format": "xml",
-      "size_bytes": 868,
-      "sha256": "8db87c3f0595bd2052952bc6213eb829136aa32d1881779e43bbdf3693e7e5bd",
+      "size_bytes": 896,
+      "sha256": "485c293d4f0b02ab40806e53f80cef529dc1ca320e203546461fe7dcefdadd19",
       "resource": "config/robots/talon"
     },
     {
       "path": "config/robots/talon/mjcf/talon.xml",
       "type": "mjcf",
       "format": "xml",
-      "size_bytes": 5537,
-      "sha256": "df14db2186ccfc96e8f5522e6e741f94b887ba9f2db1a0630c42b1a33df7cdbb",
+      "size_bytes": 5954,
+      "sha256": "d658b0cfcdd4bb5260d4601788c8469bae61a8eab87a9d208bf7c37f75b83e16",
       "resource": "config/robots/talon"
     },
     {
