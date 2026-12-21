@@ -25,7 +25,9 @@
 
 根目录 [app.yaml](../../app.yaml) 是 Talon App 模板，通过 rocos-cfg 选择实际设备、主站、网卡及相关路径后再使用。独立主站入口按[部署说明](../../README.md)导出。型号内的 [ecm.yaml](ecm.yaml) 由 App 读取，与独立主站根级格式不能直接互换。
 
-URDF 使用 `package://self_robot_description/meshes/...` 引用本型号 mesh；visual 使用 `.glb`，collision 保留原 `.STL`。GLB 使用 glTF 标准 Y-up 坐标约定，由支持 GLB 的 URDF 查看器转换到 URDF Z-up。保持整个目录一起复制。硬件 PDO 名称及 ENI 对应已有总线资料，现场工程应选取与实际设备一致的配置。
+URDF 使用 `package://self_robot_description/meshes/...` 引用本型号 mesh；visual 使用 `.glb`，collision 保留原 `.STL`。GLB 已按 [Z-up 约定](../../../docs/resource-management.md#模型与视觉) 写入连杆局部坐标。将 `robot.urdf` 和 `meshes/` 一起导入 RobotsFan，无需转轴。硬件 PDO 名称及 ENI 对应已有总线资料，现场工程应选取与实际设备一致的配置。
+
+**碰撞姿态差异**　GLB 与同名 STL 的局部三角面一致。原 URDF 的 `link_1` 至 `link_6` 在 `collision/origin` 中比 `visual/origin` 多绕 Z 轴旋转 π，叠加显示会错位。此次转轴保留原设置。MJCF 的视觉和碰撞网格使用相同姿态。
 
 MJCF 与 URDF 的七轴位置限位统一，仿真伺服参数保留。MJCF 物理步长为 1 ms，连杆使用独立的地面碰撞几何体。实测零点、运动学和动力学参数进入对应设备档案，不写回通用型号目录。
 

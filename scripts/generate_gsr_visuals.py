@@ -21,6 +21,9 @@ def split_glb(path):
     if (magic, version, size, kind) != (b"glTF", 2, len(raw), b"JSON"):
         raise ValueError(f"{path}: expected GLB 2.0")
     doc = json.loads(raw[20:20 + length])
+    scene = doc["scenes"][doc.get("scene", 0)]
+    if scene.get("extras", {}).get("rocosUpAxis") != "Z":
+        raise ValueError(f"{path}: expected Z-up GLB in the URDF link frame")
     binary = memoryview(raw)[28 + length:]
     node, = doc["nodes"]
     if {"matrix", "rotation", "translation", "scale"} & node.keys():
@@ -62,8 +65,8 @@ def split_glb(path):
 
         data = bytearray(struct.pack("<4i", len(points), len(normals), len(uv), len(indices) // 3))
         for vectors in (points, normals):
-            for x, y, z in vectors:
-                data.extend(struct.pack("<3f", x, -z, y))  # glTF Y-up to URDF Z-up
+            for vector in vectors:
+                data.extend(struct.pack("<3f", *vector))
         for u, v in uv:
             data.extend(struct.pack("<2f", u, 1 - v))
         for index, in indices:

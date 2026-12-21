@@ -4,7 +4,7 @@
   "summary": {
     "resource_count": 14,
     "file_count": 163,
-    "total_size_bytes": 57140499,
+    "total_size_bytes": 57142364,
     "resource_types": {
       "config_template": 5,
       "device": 2,
@@ -164,8 +164,8 @@
       "path": "AGENTS.md",
       "type": "documentation",
       "format": "md",
-      "size_bytes": 2498,
-      "sha256": "f77f61fb633058d54f8479c4c1fe2f923a82b327633237bc7bf910104d913768",
+      "size_bytes": 2564,
+      "sha256": "1522450a3ccc26df06b296271f3747653e6bdafc56ea85140d3e0b91261ae5ce",
       "resource": null
     },
     {
@@ -324,8 +324,8 @@
       "path": "config/robots/gsr/README.md",
       "type": "documentation",
       "format": "md",
-      "size_bytes": 4757,
-      "sha256": "3cb62474dd9a1c9c49e58fe43d484213cbc8a116ccd7e3a154fdb6d7d79a2b25",
+      "size_bytes": 4898,
+      "sha256": "f7bf1c070d9805ac2418b295764fcdd07a010243699b412c266c93d01e11d758",
       "resource": "config/robots/gsr"
     },
     {
@@ -348,8 +348,8 @@
       "path": "config/robots/gsr/gsr.glb",
       "type": "mesh",
       "format": "glb",
-      "size_bytes": 7164900,
-      "sha256": "9d77283621d54bccb82f90b9753548dc7ae4f451ecd50de0f9411d23a71d782b",
+      "size_bytes": 7164924,
+      "sha256": "c7e5000ab41e5d1d75d248d5435fbcb3a8a0cd7b0499e916b54aac2269ee1751",
       "resource": "config/robots/gsr"
     },
     {
@@ -380,8 +380,8 @@
       "path": "config/robots/gsr/meshes/base_link.glb",
       "type": "mesh",
       "format": "glb",
-      "size_bytes": 1441876,
-      "sha256": "09b47ad60ccddc25ea92d7f03ed30d2710b2ee57eb9e8dc8e9b58ad0cf8149ea",
+      "size_bytes": 1441904,
+      "sha256": "c79ea1e3b0aec29a55d09d5abd3642b433c343fd38c87ffa079a040bfa6d4be6",
       "resource": "config/robots/gsr"
     },
     {
@@ -396,8 +396,8 @@
       "path": "config/robots/gsr/meshes/link_1.glb",
       "type": "mesh",
       "format": "glb",
-      "size_bytes": 624928,
-      "sha256": "be9d791729a1faeb24bba5914a8619a0c9ea26e9c5082b659fe3faccefba2568",
+      "size_bytes": 624956,
+      "sha256": "96097bb94d64221f7701c0f864d9008c3b5fdc2b7ad973bf9392834d73bb0b8d",
       "resource": "config/robots/gsr"
     },
     {
@@ -412,8 +412,8 @@
       "path": "config/robots/gsr/meshes/link_2.glb",
       "type": "mesh",
       "format": "glb",
-      "size_bytes": 1661148,
-      "sha256": "6a74656ce98522f86c881fdc3052fd783d5fa5b879b8e2a209ee4fa4103bdb33",
+      "size_bytes": 1661172,
+      "sha256": "0e592109130fb791cbbf6e3129aaaf989a0e7c835bdff5a84761a292cdf3159e",
       "resource": "config/robots/gsr"
     },
     {
@@ -428,8 +428,8 @@
       "path": "config/robots/gsr/meshes/link_3.glb",
       "type": "mesh",
       "format": "glb",
-      "size_bytes": 565984,
-      "sha256": "cc49f55014850d5efc0de77fe0a5a5e83146d3da4ee6b2398a56e2df3df0f5b8",
+      "size_bytes": 566016,
+      "sha256": "99592d433f04ce01be4923dbb05c7e91c1126b7579fba7f22b392c2c9b97be43",
       "resource": "config/robots/gsr"
     },
     {
@@ -444,8 +444,8 @@
       "path": "config/robots/gsr/meshes/link_4.glb",
       "type": "mesh",
       "format": "glb",
-      "size_bytes": 992856,
-      "sha256": "d9a6677667657337d7a20efef89259f27b72bc831a20ed3ca0d1abebd811fbd1",
+      "size_bytes": 992884,
+      "sha256": "0dc71c5b78728228cc64bd944aab04cce163a71e2edf72df714c125d87802a60",
       "resource": "config/robots/gsr"
     },
     {
@@ -460,8 +460,8 @@
       "path": "config/robots/gsr/meshes/link_5.glb",
       "type": "mesh",
       "format": "glb",
-      "size_bytes": 1108980,
-      "sha256": "ae5f86fe339831f2a65c275a40f8d57ac25f61f602da5c9c5b1a264a736eb68b",
+      "size_bytes": 1109008,
+      "sha256": "6f075c7d30426a916045813a040d79c53bf3e4abea3441ca6e98ef677421f8e7",
       "resource": "config/robots/gsr"
     },
     {
@@ -476,8 +476,8 @@
       "path": "config/robots/gsr/meshes/link_6.glb",
       "type": "mesh",
       "format": "glb",
-      "size_bytes": 1447948,
-      "sha256": "7b537954506059b167560a201c3b8b9baab8145ac250ff9317201317be9e98ca",
+      "size_bytes": 1447980,
+      "sha256": "900c3e0530a69a8f42e525270f4f06288af435387067161a9ddbec1764b7233d",
       "resource": "config/robots/gsr"
     },
     {
@@ -492,8 +492,8 @@
       "path": "config/robots/gsr/meshes/link_7.glb",
       "type": "mesh",
       "format": "glb",
-      "size_bytes": 1251748,
-      "sha256": "64d3c5497bded7d119c3d143c100908745322ed689e5a1ab1b9c87d5071fc77e",
+      "size_bytes": 1251776,
+      "sha256": "8f69815ad5a135b898aad5e3cc83663194f8d14f3adea2d3c05dce63bc0b2078",
       "resource": "config/robots/gsr"
     },
     {
@@ -948,8 +948,8 @@
       "path": "config/robots/talon/README.md",
       "type": "documentation",
       "format": "md",
-      "size_bytes": 2495,
-      "sha256": "b017d2929264e3b8773a4c43aa1ac34d94ed9fc858ca0de616d44c3e7d38ef7f",
+      "size_bytes": 2823,
+      "sha256": "bedcd40b763c48e4b76644b54179987c0d9279d94714790bef5756305c178120",
       "resource": "config/robots/talon"
     },
     {
@@ -996,8 +996,8 @@
       "path": "config/robots/talon/meshes/base_link.glb",
       "type": "mesh",
       "format": "glb",
-      "size_bytes": 544692,
-      "sha256": "a9b781850a01f7dfbb8dfb35b158ad53ae3d7a578423bb91c59fc38d54149f93",
+      "size_bytes": 544720,
+      "sha256": "c21145fb87bd5e8c6cac2287775dda84695b7d688264adf139c9c901f6177348",
       "resource": "config/robots/talon"
     },
     {
@@ -1012,8 +1012,8 @@
       "path": "config/robots/talon/meshes/link_1.glb",
       "type": "mesh",
       "format": "glb",
-      "size_bytes": 554920,
-      "sha256": "5492b5e5f93fc05b3c843d16b654828a29ba2102f5573b1116b9835f26ad202c",
+      "size_bytes": 554948,
+      "sha256": "9c90546c7f084ba7e566458f4974108715a466cd02d25614d288c8a563fbf0e7",
       "resource": "config/robots/talon"
     },
     {
@@ -1028,8 +1028,8 @@
       "path": "config/robots/talon/meshes/link_2.glb",
       "type": "mesh",
       "format": "glb",
-      "size_bytes": 673160,
-      "sha256": "cfa140fe20c5b7a8696b88c0cb173a717782439db105a96729556dd9d10bea2e",
+      "size_bytes": 673184,
+      "sha256": "7841f0dbd346d55c6d664520b4cab428945ca0d37c343ebc6fc66d75f832fca8",
       "resource": "config/robots/talon"
     },
     {
@@ -1044,8 +1044,8 @@
       "path": "config/robots/talon/meshes/link_3.glb",
       "type": "mesh",
       "format": "glb",
-      "size_bytes": 494564,
-      "sha256": "775f034583709f81f0d5bf4c14ea370c5e8517503fb4bd07da75a66fbf7d8d11",
+      "size_bytes": 494588,
+      "sha256": "017d714047863f309c160c760fae1317799d28260b012a39d02b80b8cf278777",
       "resource": "config/robots/talon"
     },
     {
@@ -1060,8 +1060,8 @@
       "path": "config/robots/talon/meshes/link_4.glb",
       "type": "mesh",
       "format": "glb",
-      "size_bytes": 634852,
-      "sha256": "cad95d5bc1a7ab0d5cf8a77559f276ab74c6681fd70a57e843456afcfd6042b9",
+      "size_bytes": 634880,
+      "sha256": "b0b4f95bac056841142edc6954d63aa20c4427cfffe10b45107acc8623eae00f",
       "resource": "config/robots/talon"
     },
     {
@@ -1076,8 +1076,8 @@
       "path": "config/robots/talon/meshes/link_5.glb",
       "type": "mesh",
       "format": "glb",
-      "size_bytes": 481336,
-      "sha256": "65f2c30a82d5831f4650f9858100c9d1ef5d42207a4582ff0fbc123b838c9001",
+      "size_bytes": 481364,
+      "sha256": "947bfcaa2b3771e15950ffb6acae32d82dbbe92102eea302ae17ff789a7317dc",
       "resource": "config/robots/talon"
     },
     {
@@ -1092,8 +1092,8 @@
       "path": "config/robots/talon/meshes/link_6.glb",
       "type": "mesh",
       "format": "glb",
-      "size_bytes": 605204,
-      "sha256": "7a8a39ffdcd2c3c3e8876414d03728c4de7852e8df6ce8b3e5b4b96521ea0fae",
+      "size_bytes": 605232,
+      "sha256": "5c3b3f98e1957c7478d675498bdd0035f6a32d546056c1ea4e9a54fd4c5f6941",
       "resource": "config/robots/talon"
     },
     {
@@ -1108,8 +1108,8 @@
       "path": "config/robots/talon/meshes/link_7.glb",
       "type": "mesh",
       "format": "glb",
-      "size_bytes": 221660,
-      "sha256": "f53adf81d118b89339ce104f1874ac6dc1283f95f28ff1056c1c5c44be25e1af",
+      "size_bytes": 221688,
+      "sha256": "cadf58f09f99478a5ed360a79312add6be1b4bb0456b78164f1e69479a9cb05b",
       "resource": "config/robots/talon"
     },
     {
@@ -1452,8 +1452,8 @@
       "path": "docs/resource-management.md",
       "type": "documentation",
       "format": "md",
-      "size_bytes": 8882,
-      "sha256": "8cb0a47adbb1da9c5e51907e42723dbc444898e2610f3e0c55e9f794ae1c3e39",
+      "size_bytes": 9744,
+      "sha256": "289929c1b11568acaebd42217de6f149c6d68cca450a83590fa52a6fa947325f",
       "resource": null
     },
     {

@@ -1,6 +1,7 @@
 """Offline checks for GSR source migration, GLB assets and EtherCAT mappings."""
 
 import json
+import math
 from pathlib import Path
 import struct
 import unittest
@@ -29,7 +30,7 @@ def stl_faces(path):
 
 
 def glb_faces(doc, binary, parts):
-    """Read the uncompressed, tightly packed accessors exported for GSR."""
+    """Compare raw GLB coordinates directly with the link-local STL."""
     def read(index, fmt):
         acc = doc["accessors"][index]
         view = doc["bufferViews"][acc["bufferView"]]
@@ -40,7 +41,7 @@ def glb_faces(doc, binary, parts):
 
     faces = set()
     for part in parts:
-        points = [(x, -z, y) for x, y, z in read(part["attributes"]["POSITION"], "<3f")]
+        points = list(read(part["attributes"]["POSITION"], "<3f"))
         idx = part["indices"]
         fmt = {5121: "<B", 5123: "<H", 5125: "<I"}[doc["accessors"][idx]["componentType"]]
         vertices = (points[i] for i, in read(idx, fmt))
@@ -75,38 +76,78 @@ class GsrTests(unittest.TestCase):
                 self.assertEqual(joint.find(tag).attrib, self.source.find(path + "/" + tag).attrib)
         self.assertIsNone(self.robot.find("link[@name='link_8']/visual"))
 
+    def test_display_assembly(self):
+        data = (ROOT / "gsr.glb").read_bytes()
+        doc = json.loads(data[20:20 + struct.unpack_from("<I", data, 12)[0]])
+        nodes = doc["nodes"]
+        parent, = doc["scenes"][doc["scene"]]["nodes"]
+        self.assertEqual(nodes[parent]["name"], "base_link")
+        self.assertFalse({"matrix", "translation", "rotation", "scale"} & nodes[parent].keys())
+        for i, angle in enumerate([0, 4, 0, 121, 0, 55, 0], 1):
+            child, = nodes[parent]["children"]
+            node = nodes[child]
+            joint = self.robot.find(f"joint[@name='joint_{i}']")
+            self.assertEqual(node["name"], joint.find("child").get("link"))
+            self.assertFalse({"matrix", "scale"} & node.keys())
+            origin = joint.find("origin")
+            xyz = map(float, origin.get("xyz").split())
+            for a, b in zip(xyz, node.get("translation", [0, 0, 0]), strict=True):
+                self.assertAlmostEqual(a, b, places=6)
+            # URDF joint frame Rx(roll) followed by the local Z display rotation.
+            roll, pitch, yaw = map(float, origin.get("rpy").split())
+            self.assertEqual((pitch, yaw), (0, 0))
+            self.assertEqual(joint.find("axis").get("xyz"), "0 0 1")
+            s, c = math.sin(roll / 2), math.cos(roll / 2)
+            u, v = math.sin(math.radians(angle) / 2), math.cos(math.radians(angle) / 2)
+            expected = [s * v, -s * u, c * u, c * v]
+            actual = node.get("rotation", [0, 0, 0, 1])
+            sign = -1 if actual[3] < 0 else 1
+            for a, b in zip(expected, actual, strict=True):
+                self.assertAlmostEqual(a, sign * b, places=6)
+            parent = child
+
     def test_embedded_glb(self):
-        for name in LINKS + ["gsr"]:
-            data = (ROOT / ("gsr.glb" if name == "gsr" else f"meshes/{name}.glb")).read_bytes()
-            magic, version, size, length, kind = struct.unpack_from("<4sIII4s", data)
-            self.assertEqual((magic, version, size, kind), (b"glTF", 2, len(data), b"JSON"))
-            doc = json.loads(data[20:20 + length])
-            expected = LINKS if name == "gsr" else [name]
-            self.assertCountEqual([n["name"] for n in doc["nodes"]], expected)
-            self.assertTrue(doc["images"])
-            for image in doc["images"]:
-                self.assertIn("bufferView", image)
-            self.assertTrue(all("uri" not in b for b in doc["buffers"]))
-            for node in doc["nodes"]:
-                link = node["name"]
-                if name != "gsr":
-                    self.assertFalse({"matrix", "translation", "rotation", "scale"} & node.keys())
-                parts = doc["meshes"][node["mesh"]]["primitives"]
-                actual = glb_faces(doc, memoryview(data)[28 + length:], parts)
-                original = stl_faces(ROOT / f"meshes/{link}.STL")
-                self.assertEqual(len(original - actual), 0, f"{link} missing faces")
-                self.assertEqual(len(actual - original), 0, f"{link} unexpected faces")
-                materials = {}
-                for part in parts:
-                    self.assertTrue({"NORMAL", "POSITION", "TEXCOORD_0"} <= part["attributes"].keys())
-                    m = doc["materials"][part["material"]]
-                    materials[m["name"]] = m
-                self.assertIn("normalTexture", materials["GSR_RAL9003_Matte"])
-                self.assertEqual("GSR_Status_LED" in materials, link == "link_6")
-                if link == "link_6":
-                    led = materials["GSR_Status_LED"]
-                    self.assertEqual(led.get("emissiveFactor", [0, 0, 0]), [0, 0, 0])
-                    self.assertIn("baseColorTexture", led["pbrMetallicRoughness"])
+        for root in (ROOT, ROOT.parent / "talon"):
+            for name in LINKS + (["gsr"] if root == ROOT else []):
+                path = root / ("gsr.glb" if name == "gsr" else f"meshes/{name}.glb")
+                with self.subTest(path=path):
+                    self.check_glb(path, root)
+
+    def check_glb(self, path, root):
+        name = path.stem
+        data = path.read_bytes()
+        magic, version, size, length, kind = struct.unpack_from("<4sIII4s", data)
+        self.assertEqual((magic, version, size, kind), (b"glTF", 2, len(data), b"JSON"))
+        doc = json.loads(data[20:20 + length])
+        self.assertEqual(doc["scenes"][doc["scene"]]["extras"]["rocosUpAxis"], "Z")
+        expected = LINKS if name == "gsr" else [name]
+        self.assertCountEqual([n["name"] for n in doc["nodes"]], expected)
+        self.assertTrue(doc["images"])
+        for image in doc["images"]:
+            self.assertIn("bufferView", image)
+        self.assertTrue(all("uri" not in b for b in doc["buffers"]))
+        for node in doc["nodes"]:
+            link = node["name"]
+            if name != "gsr":
+                self.assertFalse({"matrix", "translation", "rotation", "scale"} & node.keys())
+            parts = doc["meshes"][node["mesh"]]["primitives"]
+            actual = glb_faces(doc, memoryview(data)[28 + length:], parts)
+            original = stl_faces(root / f"meshes/{link}.STL")
+            self.assertEqual(len(original - actual), 0, f"{link} missing faces")
+            self.assertEqual(len(actual - original), 0, f"{link} unexpected faces")
+            materials = {}
+            for part in parts:
+                self.assertTrue({"NORMAL", "POSITION", "TEXCOORD_0"} <= part["attributes"].keys())
+                m = doc["materials"][part["material"]]
+                materials[m["name"]] = m
+            if root != ROOT:
+                continue
+            self.assertIn("normalTexture", materials["GSR_RAL9003_Matte"])
+            self.assertEqual("GSR_Status_LED" in materials, link == "link_6")
+            if link == "link_6":
+                led = materials["GSR_Status_LED"]
+                self.assertEqual(led.get("emissiveFactor", [0, 0, 0]), [0, 0, 0])
+                self.assertIn("baseColorTexture", led["pbrMetallicRoughness"])
 
     @unittest.skipUnless(yaml, "Install PyYAML to check GSR configuration")
     def test_driver_bindings_and_limits(self):

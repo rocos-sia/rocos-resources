@@ -10,8 +10,8 @@
 
 - 型号包 `gsr`，初版 `1.0.0`。运动链从 `base_link` 经 `joint_1…7` 到 `link_7`，`joint_8` 将传感器帧 `link_8` 固定在同一位置。末端没有重复加载第七轴网格。
 - [原始 URDF](source/robot.urdf) 保留 SolidWorks 导出注释及旧硬件扩展，供追溯。运行版使用 `package://gsr/meshes/…`，包根为本目录。原文件的七个 `continuous` 关节都有明确硬件限位，故改为 `revolute`，其余安装变换、轴、质量、质心和惯量沿用原值。
-- [分件](meshes/) 用米作单位。visual 读取同名 GLB，collision 保留原 STL。查看器应将 glTF Y-up 转为 URDF Z-up 一次。整机 GLB 按父子节点装配，展示角度为 `[0, 4, 0, 121, 0, 55, 0]°`，节点附有 `joint` 与 `display_angle_deg`。该姿态仅用于展示，不作控制零位或运动指令。
-- Blender 导入时合并了 `link_3.STL` 的 308 个、`link_5.STL` 的 1,718 个重复三角面。整机共 132,403 个三角面。[离线测试](../../../tests/test_gsr.py) 将 GLB 转回连杆局部坐标，比较去重后的逐面顶点集合。完整配置测试需要 PyYAML。
+- [分件](meshes/) 用米作单位。visual 读取同名 GLB，collision 保留原 STL。分件与整机均已按 [Z-up 约定](../../../docs/resource-management.md#模型与视觉) 写入坐标。将 `robot.urdf` 和 `meshes/` 一起导入 RobotsFan，无需转轴。整机 GLB 按父子节点装配，展示角度为 `[0, 4, 0, 121, 0, 55, 0]°`，节点附有 `joint` 与 `display_angle_deg`。该姿态仅用于展示，不作控制零位或运动指令。
+- Blender 导入时合并了 `link_3.STL` 的 308 个、`link_5.STL` 的 1,718 个重复三角面。整机共 132,403 个三角面。[离线测试](../../../tests/test_gsr.py) 直接比较 GLB 与 STL 去重后的逐面顶点集合，并核对整机节点变换。完整配置测试需要 PyYAML。
 - 依据项目方实拍，在 Blender 3.3 中将原 STL 分区，制作微纹理、密封环、金属法兰和接口。白漆材质 `GSR_RAL9003_Matte` 采用近似 sRGB `#F4F4F2`、金属度 0、粗糙度 0.53。渲染色仅作外观参考，未做实物色差测量。
 - **LED 在 [link_6.glb](meshes/link_6.glb) 的腕部端盖下方**。按源几何分件，端盖随 `link_6` 运动，输出法兰随 `link_7` 旋转。整机和分件均用独立材质 `GSR_Status_LED` 表示约 8 mm 宽的乳白扩散环，默认发光因子为零。查看器可按名称修改该材质的 `emissiveFactor`（线性 RGB），熄灯时恢复 `[0, 0, 0]`。模型未定义状态色，也不连接实机灯控。
 
