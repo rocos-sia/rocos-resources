@@ -1,0 +1,243 @@
+# GSR 名义值来自 source/robot.urdf，PDO 与 eni7s.xml 的 ProcessImage 对照。
+# id 为零基拓扑位置。速度沿用位置比例，负载力矩来源及 1.0 比例待实机核定。
+hardware:
+  - id: 0  # Slave_1001
+    type: driver
+    joint_name: joint_1
+    torque_source: load_torque
+    limit:
+      lower: -2.98
+      upper: 2.98
+      vel: 3.0
+      acc: 10.0
+      jerk: 150.0
+      effort: 30.0
+    transform:
+      ratio: 1.0
+      offset_pos_cnt: 0
+      pos_per_unit: 166886.0536
+      vel_per_unit: 166886.0536
+      torque_per_unit: 1.0
+      load_torque_per_unit: 1.0
+      user_unit_name: rad
+    inputs:
+      status_word: "Statusword"
+      position_actual_value: "Position actual value"
+      velocity_actual_value: "Velocity actual value"
+      torque_actual_value: "Torque actual value"
+      load_torque_value: "Analog Input 1"
+      secondary_position_value: "Auxiliary position actual value"
+    outputs:
+      control_word: "Controlword"
+      mode_of_operation: "Modes of operation"
+      target_position: "Target position"
+      target_velocity: "Target velocity"
+      target_torque: "Target torque"
+
+  - id: 1  # Slave_1002
+    type: driver
+    joint_name: joint_2
+    torque_source: load_torque
+    limit:
+      lower: -1.92
+      upper: 1.92
+      vel: 3.0
+      acc: 10.0
+      jerk: 150.0
+      effort: 30.0
+    transform:
+      ratio: 1.0
+      offset_pos_cnt: 0
+      pos_per_unit: 166886.0536
+      vel_per_unit: 166886.0536
+      torque_per_unit: 1.0
+      load_torque_per_unit: 1.0
+      user_unit_name: rad
+    inputs:
+      status_word: "Statusword"
+      position_actual_value: "Position actual value"
+      velocity_actual_value: "Velocity actual value"
+      torque_actual_value: "Torque actual value"
+      load_torque_value: "Analog Input 1"
+      secondary_position_value: "Auxiliary position actual value"
+    outputs:
+      control_word: "Controlword"
+      mode_of_operation: "Modes of operation"
+      target_position: "Target position"
+      target_velocity: "Target velocity"
+      target_torque: "Target torque"
+
+  - id: 2  # Slave_1003
+    type: driver
+    joint_name: joint_3
+    torque_source: load_torque
+    limit:
+      lower: -2.89
+      upper: 2.89
+      vel: 3.0
+      acc: 10.0
+      jerk: 150.0
+      effort: 30.0
+    transform:
+      ratio: 1.0
+      offset_pos_cnt: 0
+      pos_per_unit: 166886.0536
+      vel_per_unit: 166886.0536
+      torque_per_unit: 1.0
+      load_torque_per_unit: 1.0
+      user_unit_name: rad
+    inputs:
+      status_word: "Statusword"
+      position_actual_value: "Position actual value"
+      velocity_actual_value: "Velocity actual value"
+      torque_actual_value: "Torque actual value"
+      load_torque_value: "Analog Input 1"
+      secondary_position_value: "Auxiliary position actual value"
+    outputs:
+      control_word: "Controlword"
+      mode_of_operation: "Modes of operation"
+      target_position: "Target position"
+      target_velocity: "Target velocity"
+      target_torque: "Target torque"
+
+  - id: 3  # Slave_1004
+    type: driver
+    joint_name: joint_4
+    torque_source: load_torque
+    limit:
+      lower: -2.18
+      upper: 2.18
+      vel: 3.0
+      acc: 10.0
+      jerk: 150.0
+      effort: 30.0
+    transform:
+      ratio: 1.0
+      offset_pos_cnt: 0
+      pos_per_unit: 166886.0536
+      vel_per_unit: 166886.0536
+      torque_per_unit: 1.0
+      load_torque_per_unit: 1.0
+      user_unit_name: rad
+    inputs:
+      status_word: "Statusword"
+      position_actual_value: "Position actual value"
+      velocity_actual_value: "Velocity actual value"
+      torque_actual_value: "Torque actual value"
+      load_torque_value: "Analog Input 1"
+      secondary_position_value: "Auxiliary position actual value"
+    outputs:
+      control_word: "Controlword"
+      mode_of_operation: "Modes of operation"
+      target_position: "Target position"
+      target_velocity: "Target velocity"
+      target_torque: "Target torque"
+
+  - id: 4  # Slave_1005
+    type: driver
+    joint_name: joint_5
+    torque_source: load_torque
+    limit:
+      lower: -2.98
+      upper: 2.98
+      vel: 3.0
+      acc: 10.0
+      jerk: 150.0
+      effort: 30.0
+    transform:
+      ratio: 1.0
+      offset_pos_cnt: 0
+      pos_per_unit: 166886.0536
+      vel_per_unit: 166886.0536
+      torque_per_unit: 1.0
+      load_torque_per_unit: 1.0
+      user_unit_name: rad
+    inputs:
+      status_word: "Statusword"
+      position_actual_value: "Position actual value"
+      velocity_actual_value: "Velocity actual value"
+      torque_actual_value: "Torque actual value"
+      load_torque_value: "Analog Input 1"
+      secondary_position_value: "Auxiliary position actual value"
+    outputs:
+      control_word: "Controlword"
+      mode_of_operation: "Modes of operation"
+      target_position: "Target position"
+      target_velocity: "Target velocity"
+      target_torque: "Target torque"
+
+  - id: 5  # Slave_1006
+    type: driver
+    joint_name: joint_6
+    torque_source: load_torque
+    limit:
+      lower: -2.98
+      upper: 2.98
+      vel: 3.0
+      acc: 10.0
+      jerk: 150.0
+      effort: 30.0
+    transform:
+      ratio: 1.0
+      offset_pos_cnt: 0
+      pos_per_unit: 166886.0536
+      vel_per_unit: 166886.0536
+      torque_per_unit: 1.0
+      load_torque_per_unit: 1.0
+      user_unit_name: rad
+    inputs:
+      status_word: "Statusword"
+      position_actual_value: "Position actual value"
+      velocity_actual_value: "Velocity actual value"
+      torque_actual_value: "Torque actual value"
+      load_torque_value: "Analog Input 1"
+      secondary_position_value: "Auxiliary position actual value"
+    outputs:
+      control_word: "Controlword"
+      mode_of_operation: "Modes of operation"
+      target_position: "Target position"
+      target_velocity: "Target velocity"
+      target_torque: "Target torque"
+
+  - id: 6  # Slave_1007
+    type: driver
+    joint_name: joint_7
+    torque_source: load_torque
+    limit:
+      lower: -2.98
+      upper: 2.98
+      vel: 3.0
+      acc: 10.0
+      jerk: 150.0
+      effort: 30.0
+    transform:
+      ratio: 1.0
+      offset_pos_cnt: 0
+      pos_per_unit: 166886.0536
+      vel_per_unit: 166886.0536
+      torque_per_unit: 1.0
+      load_torque_per_unit: 1.0
+      user_unit_name: rad
+    inputs:
+      status_word: "Statusword"
+      position_actual_value: "Position actual value"
+      velocity_actual_value: "Velocity actual value"
+      torque_actual_value: "Torque actual value"
+      load_torque_value: "Analog Input 1"
+      secondary_position_value: "Auxiliary position actual value"
+    outputs:
+      control_word: "Controlword"
+      mode_of_operation: "Modes of operation"
+      target_position: "Target position"
+      target_velocity: "Target velocity"
+      target_torque: "Target torque"
+
+  - id: 7  # Slave_1008
+    type: ft_sensor
+    inputs:
+      fx: "Fx"
+      fy: "Fy"
+      fz: "Fz"
+      tx: "Mx"
+      ty: "My"
+      tz: "Mz"

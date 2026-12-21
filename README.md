@@ -6,15 +6,18 @@
 
 ## 资源索引
 
+新增型号、设备与标定数据请参照[数据管理与型号接入规范](docs/resource-management.md)。
+
 | 资源 | 用途 | 说明 |
 | --- | --- | --- |
-| [Talon](config/robots/talon/README.md) | 七轴机械臂，ECM 与 MuJoCo 资料 | URDF、硬件参数、ENI、8 个 STL、MJCF |
+| [GSR](config/robots/gsr/README.md) | 七轴医疗协作机械臂，末端六维力传感器 | [整机 GLB](config/robots/gsr/gsr.glb)、URDF、8 对 GLB/STL、硬件、ENI、ECM、IgH v2 与 [MuJoCo 仿真](config/robots/gsr/mjcf/README.md) |
+| [Talon](config/robots/talon/README.md) | 七轴机械臂，ECM 与 MuJoCo 资料 | URDF、硬件参数、ENI、8 对 GLB/STL、MJCF |
 | [RCM](config/robots/rcm/README.md) | RCM 机械臂，MuJoCo 连接示例 | URDF、8 个驱动槽位、力传感器、9 个 STL、MJCF |
 | [talon_001](config/devices/talon_001/README.md) | Talon 设备档案 | 无工具启动配置、已有帧记录、标定归档目录 |
 | [rcm_sim](config/devices/rcm_sim/README.md) | RCM 仿真实例档案 | 保留原仿真身份，不代表已登记实机序列号 |
 | [demo_gripper](config/tools/demo_gripper/README.md) | 静态示例夹爪 | 模型与名义 TCP |
 | [robotiq_2f85](config/tools/robotiq_2f85/README.md) | Robotiq 2F-85 展示模型 | URDF、9 个 STL、原始来源与 BSD-3-Clause 许可 |
-| [启动模板](config/README.md) | 软件配置起点 | App、RCM App、ECM、IgH、用户差量和辨识阻抗模板 |
+| [启动模板](config/README.md) | 软件配置起点 | App 入口、型号主站配置、用户差量和辨识阻抗模板 |
 
 机器可读索引见根目录 [manifest.json](manifest.json)，包含资源包、入口文件和逐文件类型、路径、大小及 SHA-256。索引格式、本地生成方法及 GitHub Actions 配置见 [索引维护说明](docs/manifest.md)。
 
@@ -29,11 +32,10 @@ rocos-resources/
     README.md
     app.yaml                  # Talon App 模板
     app_rcm.yaml              # RCM 仿真 App 模板
-    ecm.yaml                  # 独立 ECM 模板
-    igh.yaml                  # 独立 IgH 模板
+    app_tech6.yaml            # Techsoft App 模板
     user.yaml                 # 用户差量模板
     identified_impedance.yaml # 专项辨识阻抗模板
-    robots/<型号>/
+    robots/<型号>/            # 含型号对应的主站配置
     devices/<名称_序列号>/
     tools/<工具名称>/
     scripts/
@@ -47,7 +49,7 @@ rocos-resources/
 2. 更新现场参数，将导出的入口及相关配置放入 `<指定路径>/config`，例如 `/opt/rocos/config`。保留其他设备档案和已有标定历史。
 3. 让各程序使用这一份目录中的各自启动文件。**当前程序的 `--config` 接收具体 YAML 文件**；传入整个目录是后续程序适配目标。
 
-例如，配置完成后可使用以下入口（程序需要另外安装）：
+例如，完成工程配置并在部署目录导出独立主站入口后，可按程序版本使用以下路径。仓库未预置根级 `ecm.yaml` 和 `igh.yaml`。
 
 ```bash
 rocosAppMain --config=/opt/rocos/config/app.yaml

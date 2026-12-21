@@ -1,0 +1,243 @@
+# ROCOS App 型号主站格式 v2。从站顺序、激活的 PDO 和非映射 SDO 来自 eni7s.xml。
+# ENI 仅七个驱动有 SYNC0 周期。IgH 全站 DC 需先核实第八站能力，默认停在 PREOP。
+version: 2
+master:
+  id: 0
+  duration: 0
+  cycle: 1000  # μs
+  verbose: diagnostic
+  cpuidx: null
+  state: preop
+  dc: 'on'
+  preop_timeout_ms: 10000
+  state_timeout_ms: 60000
+  pdo_config_attempts: 5
+
+slaves:
+  - id: 0
+    name: "Slave_1001 [Elmo Drive ]"
+    dc_ref: true
+    init_commands:
+      - {name: "Op mode", index: 0x6060, sub_index: 0, type: int8, value: 8}
+      - {name: "Cycle time", index: 0x60C2, sub_index: 1, type: uint8, value: 1}
+    rx_pdos:
+      - index: 0x1607
+        entries:
+          - {name: "Controlword", index: 0x6040, sub_index: 0, bit_length: 16}
+          - {name: "Modes of operation", index: 0x6060, sub_index: 0, bit_length: 8}
+          - {name: "Target torque", index: 0x6071, sub_index: 0, bit_length: 16}
+          - {name: "Target position", index: 0x607A, sub_index: 0, bit_length: 32}
+          - {name: "Target velocity", index: 0x60FF, sub_index: 0, bit_length: 32}
+    tx_pdos:
+      - index: 0x1A07
+        entries:
+          - {name: "Statusword", index: 0x6041, sub_index: 0, bit_length: 16}
+          - {name: "Position actual value", index: 0x6064, sub_index: 0, bit_length: 32}
+          - {name: "Velocity actual value", index: 0x606C, sub_index: 0, bit_length: 32}
+          - {name: "Torque actual value", index: 0x6077, sub_index: 0, bit_length: 16}
+      - index: 0x1A1D
+        entries:
+          - {name: "Analog Input 1", index: 0x2205, sub_index: 1, bit_length: 16}
+      - index: 0x1A1E
+        entries:
+          - {name: "Auxiliary position actual value", index: 0x20A0, sub_index: 0, bit_length: 32}
+
+  - id: 1
+    name: "Slave_1002 [Elmo Drive ]"
+    dc_ref: false
+    init_commands:
+      - {name: "Op mode", index: 0x6060, sub_index: 0, type: int8, value: 8}
+      - {name: "Cycle time", index: 0x60C2, sub_index: 1, type: uint8, value: 1}
+    rx_pdos:
+      - index: 0x1607
+        entries:
+          - {name: "Controlword", index: 0x6040, sub_index: 0, bit_length: 16}
+          - {name: "Modes of operation", index: 0x6060, sub_index: 0, bit_length: 8}
+          - {name: "Target torque", index: 0x6071, sub_index: 0, bit_length: 16}
+          - {name: "Target position", index: 0x607A, sub_index: 0, bit_length: 32}
+          - {name: "Target velocity", index: 0x60FF, sub_index: 0, bit_length: 32}
+    tx_pdos:
+      - index: 0x1A07
+        entries:
+          - {name: "Statusword", index: 0x6041, sub_index: 0, bit_length: 16}
+          - {name: "Position actual value", index: 0x6064, sub_index: 0, bit_length: 32}
+          - {name: "Velocity actual value", index: 0x606C, sub_index: 0, bit_length: 32}
+          - {name: "Torque actual value", index: 0x6077, sub_index: 0, bit_length: 16}
+      - index: 0x1A1D
+        entries:
+          - {name: "Analog Input 1", index: 0x2205, sub_index: 1, bit_length: 16}
+      - index: 0x1A1E
+        entries:
+          - {name: "Auxiliary position actual value", index: 0x20A0, sub_index: 0, bit_length: 32}
+
+  - id: 2
+    name: "Slave_1003 [Elmo Drive ]"
+    dc_ref: false
+    init_commands:
+      - {name: "Op mode", index: 0x6060, sub_index: 0, type: int8, value: 8}
+      - {name: "Cycle time", index: 0x60C2, sub_index: 1, type: uint8, value: 1}
+    rx_pdos:
+      - index: 0x1607
+        entries:
+          - {name: "Controlword", index: 0x6040, sub_index: 0, bit_length: 16}
+          - {name: "Modes of operation", index: 0x6060, sub_index: 0, bit_length: 8}
+          - {name: "Target torque", index: 0x6071, sub_index: 0, bit_length: 16}
+          - {name: "Target position", index: 0x607A, sub_index: 0, bit_length: 32}
+          - {name: "Target velocity", index: 0x60FF, sub_index: 0, bit_length: 32}
+    tx_pdos:
+      - index: 0x1A07
+        entries:
+          - {name: "Statusword", index: 0x6041, sub_index: 0, bit_length: 16}
+          - {name: "Position actual value", index: 0x6064, sub_index: 0, bit_length: 32}
+          - {name: "Velocity actual value", index: 0x606C, sub_index: 0, bit_length: 32}
+          - {name: "Torque actual value", index: 0x6077, sub_index: 0, bit_length: 16}
+      - index: 0x1A1D
+        entries:
+          - {name: "Analog Input 1", index: 0x2205, sub_index: 1, bit_length: 16}
+      - index: 0x1A1E
+        entries:
+          - {name: "Auxiliary position actual value", index: 0x20A0, sub_index: 0, bit_length: 32}
+
+  - id: 3
+    name: "Slave_1004 [Elmo Drive ]"
+    dc_ref: false
+    init_commands:
+      - {name: "Op mode", index: 0x6060, sub_index: 0, type: int8, value: 8}
+      - {name: "Cycle time", index: 0x60C2, sub_index: 1, type: uint8, value: 1}
+    rx_pdos:
+      - index: 0x1607
+        entries:
+          - {name: "Controlword", index: 0x6040, sub_index: 0, bit_length: 16}
+          - {name: "Modes of operation", index: 0x6060, sub_index: 0, bit_length: 8}
+          - {name: "Target torque", index: 0x6071, sub_index: 0, bit_length: 16}
+          - {name: "Target position", index: 0x607A, sub_index: 0, bit_length: 32}
+          - {name: "Target velocity", index: 0x60FF, sub_index: 0, bit_length: 32}
+    tx_pdos:
+      - index: 0x1A07
+        entries:
+          - {name: "Statusword", index: 0x6041, sub_index: 0, bit_length: 16}
+          - {name: "Position actual value", index: 0x6064, sub_index: 0, bit_length: 32}
+          - {name: "Velocity actual value", index: 0x606C, sub_index: 0, bit_length: 32}
+          - {name: "Torque actual value", index: 0x6077, sub_index: 0, bit_length: 16}
+      - index: 0x1A1D
+        entries:
+          - {name: "Analog Input 1", index: 0x2205, sub_index: 1, bit_length: 16}
+      - index: 0x1A1E
+        entries:
+          - {name: "Auxiliary position actual value", index: 0x20A0, sub_index: 0, bit_length: 32}
+
+  - id: 4
+    name: "Slave_1005 [Elmo Drive ]"
+    dc_ref: false
+    init_commands:
+      - {name: "Op mode", index: 0x6060, sub_index: 0, type: int8, value: 8}
+      - {name: "Cycle time", index: 0x60C2, sub_index: 1, type: uint8, value: 1}
+    rx_pdos:
+      - index: 0x1607
+        entries:
+          - {name: "Controlword", index: 0x6040, sub_index: 0, bit_length: 16}
+          - {name: "Modes of operation", index: 0x6060, sub_index: 0, bit_length: 8}
+          - {name: "Target torque", index: 0x6071, sub_index: 0, bit_length: 16}
+          - {name: "Target position", index: 0x607A, sub_index: 0, bit_length: 32}
+          - {name: "Target velocity", index: 0x60FF, sub_index: 0, bit_length: 32}
+    tx_pdos:
+      - index: 0x1A07
+        entries:
+          - {name: "Statusword", index: 0x6041, sub_index: 0, bit_length: 16}
+          - {name: "Position actual value", index: 0x6064, sub_index: 0, bit_length: 32}
+          - {name: "Velocity actual value", index: 0x606C, sub_index: 0, bit_length: 32}
+          - {name: "Torque actual value", index: 0x6077, sub_index: 0, bit_length: 16}
+      - index: 0x1A1D
+        entries:
+          - {name: "Analog Input 1", index: 0x2205, sub_index: 1, bit_length: 16}
+      - index: 0x1A1E
+        entries:
+          - {name: "Auxiliary position actual value", index: 0x20A0, sub_index: 0, bit_length: 32}
+
+  - id: 5
+    name: "Slave_1006 [Elmo Drive ]"
+    dc_ref: false
+    init_commands:
+      - {name: "Op mode", index: 0x6060, sub_index: 0, type: int8, value: 8}
+      - {name: "Cycle time", index: 0x60C2, sub_index: 1, type: uint8, value: 1}
+    rx_pdos:
+      - index: 0x1607
+        entries:
+          - {name: "Controlword", index: 0x6040, sub_index: 0, bit_length: 16}
+          - {name: "Modes of operation", index: 0x6060, sub_index: 0, bit_length: 8}
+          - {name: "Target torque", index: 0x6071, sub_index: 0, bit_length: 16}
+          - {name: "Target position", index: 0x607A, sub_index: 0, bit_length: 32}
+          - {name: "Target velocity", index: 0x60FF, sub_index: 0, bit_length: 32}
+    tx_pdos:
+      - index: 0x1A07
+        entries:
+          - {name: "Statusword", index: 0x6041, sub_index: 0, bit_length: 16}
+          - {name: "Position actual value", index: 0x6064, sub_index: 0, bit_length: 32}
+          - {name: "Velocity actual value", index: 0x606C, sub_index: 0, bit_length: 32}
+          - {name: "Torque actual value", index: 0x6077, sub_index: 0, bit_length: 16}
+      - index: 0x1A1D
+        entries:
+          - {name: "Analog Input 1", index: 0x2205, sub_index: 1, bit_length: 16}
+      - index: 0x1A1E
+        entries:
+          - {name: "Auxiliary position actual value", index: 0x20A0, sub_index: 0, bit_length: 32}
+
+  - id: 6
+    name: "Slave_1007 [Elmo Drive ]"
+    dc_ref: false
+    init_commands:
+      - {name: "Op mode", index: 0x6060, sub_index: 0, type: int8, value: 8}
+      - {name: "Cycle time", index: 0x60C2, sub_index: 1, type: uint8, value: 1}
+      - {name: "ENI 0x2F41", index: 0x2F41, sub_index: 0, type: uint32, value: 262144}
+    rx_pdos:
+      - index: 0x1607
+        entries:
+          - {name: "Controlword", index: 0x6040, sub_index: 0, bit_length: 16}
+          - {name: "Modes of operation", index: 0x6060, sub_index: 0, bit_length: 8}
+          - {name: "Target torque", index: 0x6071, sub_index: 0, bit_length: 16}
+          - {name: "Target position", index: 0x607A, sub_index: 0, bit_length: 32}
+          - {name: "Target velocity", index: 0x60FF, sub_index: 0, bit_length: 32}
+    tx_pdos:
+      - index: 0x1A07
+        entries:
+          - {name: "Statusword", index: 0x6041, sub_index: 0, bit_length: 16}
+          - {name: "Position actual value", index: 0x6064, sub_index: 0, bit_length: 32}
+          - {name: "Velocity actual value", index: 0x606C, sub_index: 0, bit_length: 32}
+          - {name: "Torque actual value", index: 0x6077, sub_index: 0, bit_length: 16}
+      - index: 0x1A1D
+        entries:
+          - {name: "Analog Input 1", index: 0x2205, sub_index: 1, bit_length: 16}
+      - index: 0x1A1E
+        entries:
+          - {name: "Auxiliary position actual value", index: 0x20A0, sub_index: 0, bit_length: 32}
+      - index: 0x1A24
+        entries:
+          - {name: "App Object", index: 0x2203, sub_index: 0, bit_length: 32}
+
+  - id: 7
+    name: "Slave_1008 [P140000100-3.6.1.0-ECXML]"
+    dc_ref: false
+    init_commands: []
+    rx_pdos:
+      - index: 0x1600
+        entries:
+          - {name: "ControlCode", index: 0x7000, sub_index: 1, bit_length: 32}
+          - {name: "x", index: 0x7000, sub_index: 2, bit_length: 32}
+          - {name: "y", index: 0x7000, sub_index: 3, bit_length: 32}
+          - {name: "z", index: 0x7000, sub_index: 4, bit_length: 32}
+          - {name: "a", index: 0x7000, sub_index: 5, bit_length: 32}
+          - {name: "b", index: 0x7000, sub_index: 6, bit_length: 32}
+          - {name: "c", index: 0x7000, sub_index: 7, bit_length: 32}
+          - {name: "d", index: 0x7000, sub_index: 8, bit_length: 32}
+    tx_pdos:
+      - index: 0x1A00
+        entries:
+          - {name: "Fx", index: 0x6000, sub_index: 1, bit_length: 32}
+          - {name: "Fy", index: 0x6000, sub_index: 2, bit_length: 32}
+          - {name: "Fz", index: 0x6000, sub_index: 3, bit_length: 32}
+          - {name: "Mx", index: 0x6000, sub_index: 4, bit_length: 32}
+          - {name: "My", index: 0x6000, sub_index: 5, bit_length: 32}
+          - {name: "Mz", index: 0x6000, sub_index: 6, bit_length: 32}
+          - {name: "StatusCode", index: 0x6000, sub_index: 7, bit_length: 32}
+          - {name: "SampleCounter", index: 0x6000, sub_index: 8, bit_length: 32}
+          - {name: "Temper", index: 0x6000, sub_index: 9, bit_length: 32}

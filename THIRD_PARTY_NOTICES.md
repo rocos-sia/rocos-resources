@@ -4,6 +4,7 @@
 
 | 资源 | 来源 | 已有许可信息 |
 | --- | --- | --- |
+| [GSR](config/robots/gsr/README.md) | 项目方提供的 SolidWorks 导出件、ENI 与实拍参考。GLB、纹理与预览由本次整理生成 | 保留原始 URDF 及导出注释，未附单独的再分发许可 |
 | Talon、RCM、示例夹爪、配置模板 | [rocos-app/config](https://github.com/rocos-sia/rocos-app/tree/2d2d94550117a856c976699f504c825f3caeb312/config) 及本地设备记录 | 源目录没有为这些模型附单独许可；保留模型中的原始来源注释 |
 | Robotiq 2F-85 | PickNik Robotics，见 [SOURCE.md](config/tools/robotiq_2f85/SOURCE.md) | 保留 [BSD-3-Clause 全文](config/tools/robotiq_2f85/LICENSE) |
 | ECM/IgH 入口模板 | 本次按已有 Talon 主站参数和独立主站入口格式整理 | 模板；由 rocos-cfg 按实际工程更新 |

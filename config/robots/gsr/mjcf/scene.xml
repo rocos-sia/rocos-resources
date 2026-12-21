@@ -1,0 +1,30 @@
+<mujoco model="GSR scene">
+  <include file="gsr.xml"/>
+  <statistic center="-0.10 0 0.65" extent="1.55"/>
+  <visual>
+    <global azimuth="-48" elevation="-16" offwidth="1280" offheight="1280"/>
+    <quality offsamples="4"/>
+    <headlight ambient="0.35 0.355 0.365" diffuse="0.17 0.17 0.17" specular="0.06 0.06 0.06"/>
+    <rgba haze="0.34 0.42 0.49 1"/>
+    <map znear="0.01"/>
+  </visual>
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.13 0.21 0.28" rgb2="0.42 0.51 0.59"
+             width="512" height="3072"/>
+    <texture type="2d" name="grid" builtin="checker" rgb1="0.23 0.29 0.34" rgb2="0.255 0.32 0.37"
+             mark="edge" markrgb="0.35 0.41 0.46" width="256" height="256"/>
+    <material name="ground" texture="grid" texuniform="true" texrepeat="2 2"
+              reflectance="0.045" specular="0.08" shininess="0.1"/>
+  </asset>
+  <worldbody>
+    <!-- Avoid shadow-map speckling on the thin seals and LED diffuser. -->
+    <light name="key" directional="true" pos="-1 1.5 2.5" dir="0.32 -0.85 -0.68" castshadow="false"
+           diffuse="0.48 0.47 0.46" specular="0.26 0.26 0.26"/>
+    <light name="rim" directional="true" pos="0.6 -1 1.6" dir="-0.95 0.72 -0.3" castshadow="false"
+           diffuse="0.36 0.4 0.46" specular="0.55 0.58 0.66"/>
+    <geom name="floor" type="plane" size="0 0 0.05" material="ground" contype="1" conaffinity="2"/>
+    <camera name="overview" pos="-1.75 1.8 1.24" xyaxes="-1.8 -1.65 0  0.9735 -1.062 5.9625" fovy="36"/>
+    <camera name="display" pos="-1.69 1.63 0.985" xyaxes="-1.63 -1.455 0  0.84 -0.94 4.774" fovy="26"/>
+    <camera name="wrist" pos="-0.85 0.38 0.655" xyaxes="-0.38 -0.387 0  0.0577 -0.0566 0.294" fovy="25"/>
+  </worldbody>
+</mujoco>

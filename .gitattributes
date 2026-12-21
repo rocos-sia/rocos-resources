@@ -8,6 +8,9 @@
 *.sh text eol=lf
 *.STL binary
 *.stl binary
+*.glb binary
+*.msh binary
+config/robots/gsr/source/robot.urdf -text
 *.npz binary
 *.npy binary
 *.png binary

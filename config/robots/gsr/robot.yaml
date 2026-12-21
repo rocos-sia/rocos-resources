@@ -1,0 +1,11 @@
+schema_version: 1
+name: gsr
+package_version: "1.0.0"
+urdf: robot.urdf
+base_link: base_link
+tip_link: link_8
+ecat_id: 0
+hardware_config: hardware.yaml
+# 切换 IgH 时同时选择 igh 和 igh.yaml，见 README 的版本及 DC 限制。
+master_type: ecm
+master_config: ecm.yaml

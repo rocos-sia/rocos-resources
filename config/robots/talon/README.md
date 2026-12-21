@@ -23,7 +23,7 @@
 
 ## 使用
 
-根目录 [app.yaml](../../app.yaml) 是 Talon App 模板；通过 rocos-cfg 选择实际设备、主站、网卡及相关路径后再使用。独立主站模板见 [ecm.yaml](../../ecm.yaml) 和 [igh.yaml](../../igh.yaml)。型号内的 `ecm.yaml` 与根目录同名文件供不同消费者读取，不能直接互换。
+根目录 [app.yaml](../../app.yaml) 是 Talon App 模板，通过 rocos-cfg 选择实际设备、主站、网卡及相关路径后再使用。独立主站入口按[部署说明](../../README.md)导出。型号内的 [ecm.yaml](ecm.yaml) 由 App 读取，与独立主站根级格式不能直接互换。
 
 URDF 使用 `package://self_robot_description/meshes/...` 引用本型号 mesh；visual 使用 `.glb`，collision 保留原 `.STL`。GLB 使用 glTF 标准 Y-up 坐标约定，由支持 GLB 的 URDF 查看器转换到 URDF Z-up。保持整个目录一起复制。硬件 PDO 名称及 ENI 对应已有总线资料，现场工程应选取与实际设备一致的配置。
 

@@ -8,8 +8,8 @@
 | --- | --- | --- |
 | [app.yaml](app.yaml) | Talon 的 App 组合配置 | `robots/talon/robot.yaml`、`devices/talon_001/device.yaml` |
 | [app_rcm.yaml](app_rcm.yaml) | RCM 仿真 App 配置 | `robots/rcm/robot.yaml`、`devices/rcm_sim/device.yaml` |
-| [ecm.yaml](ecm.yaml) | 独立 rocos-ecm 启动模板 | 根级参数；Talon ENI；授权留空 |
-| [igh.yaml](igh.yaml) | 独立 rocos-igh 启动模板 | ENI 模式；Talon ENI；IgH 专有启动参数 |
+| [robots/gsr/ecm.yaml](robots/gsr/ecm.yaml) | GSR 型号 ECM 配置 | `master` 结构，引用同目录的 `eni7s.xml` |
+| [robots/gsr/igh.yaml](robots/gsr/igh.yaml) | GSR 型号 IgH v2 配置 | 含八个从站的 PDO 与初始化参数 |
 | [user.yaml](user.yaml) | App 唯一用户差量模板 | 空映射，继承基础文件 |
 | [identified_impedance.yaml](identified_impedance.yaml) | 辨识模型阻抗控制专项模板 | 七轴数组示例，结果路径含待填写的 `<run>` |
 
@@ -22,7 +22,7 @@
 3. 将导出的入口及相关配置更新到对应位置，保留其他设备的标定和维护档案。
 4. 各程序通过 `--config` 读取对应 YAML。当前不支持直接把目录传给各程序。
 
-`ecm.yaml` 是独立主站的根级配置；`robots/talon/ecm.yaml` 是 App 所读的 `master` 结构，两者用途不同，实际工程参数由 rocos-cfg 一起配置。`igh.yaml` 仅为独立 IgH 的 ENI 模板，不会自动让当前 Talon App 入口切换到 IgH。
+当前仓库未提供根级 `ecm.yaml`、`igh.yaml`。独立主站需要按程序版本导出入口，核对参数层级和 ENI 路径。型号主站配置由 `robot.yaml` 选择，切换时同步设置 `master_type` 和 `master_config`。不同解析器的适用范围见 [GSR 接入说明](robots/gsr/README.md)。
 
 `identified_impedance.yaml` 没有实测辨识结果。使用前将原始 URDF、`rigid_model.json`、`friction_model.json` 保存到对应设备本次辨识目录，再填写模板中的路径及实验增益。它由专项程序读取，不作为 `device.yaml` 的动力学辨识结果直接加载。
 

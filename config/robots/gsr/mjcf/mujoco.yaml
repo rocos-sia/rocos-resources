@@ -1,0 +1,7 @@
+# GSR 仿真入口。需要支持 pos_per_unit 的 rocos-mujoco（v3 c6c0f14）。
+model: scene.xml
+hardware_config: ../hardware.yaml
+ecat_id: 0
+cycle_time_us: 1000.0
+duration_sec: -1.0
+visualize: true

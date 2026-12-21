@@ -1,0 +1,141 @@
+<mujoco model="gsr">
+  <compiler angle="radian" autolimits="true" inertiafromgeom="false" />
+  <option integrator="implicitfast" timestep="0.001" />
+  <default>
+    <default class="gsr">
+      <joint type="hinge" axis="0 0 1" />
+      <default class="visual">
+        <geom type="mesh" group="2" contype="0" conaffinity="0" mass="0" />
+      </default>
+      <default class="collision">
+        <geom type="mesh" group="3" contype="2" conaffinity="1" rgba="0.12 0.62 0.88 0.38" mass="0" />
+      </default>
+    </default>
+  </default>
+  <asset>
+    <texture name="diffuser" type="2d" file="visual/diffuser.png" />
+    <material name="GSR_RAL9003_Matte" rgba="0.957 0.957 0.949 1" specular="0.09" shininess="0.16" />
+    <material name="GSR_Graphite_Seal" rgba="0.098 0.102 0.122 1" specular="0.11" shininess="0.3" />
+    <material name="GSR_Satin_Steel" rgba="0.757 0.780 0.804 1" specular="0.8" shininess="0.48" />
+    <material name="GSR_Port_Titanium" rgba="0.416 0.439 0.467 1" specular="0.65" shininess="0.4" />
+    <material name="GSR_Status_LED" texture="diffuser" rgba="1 1 1 1" specular="0.24" shininess="0.25" emission="0" />
+    <mesh name="base_link" file="../meshes/base_link.STL" />
+    <mesh name="base_link_paint" file="visual/base_link_paint.msh" />
+    <mesh name="base_link_port" file="visual/base_link_port.msh" />
+    <mesh name="base_link_seal" file="visual/base_link_seal.msh" />
+    <mesh name="base_link_steel" file="visual/base_link_steel.msh" />
+    <mesh name="link_1" file="../meshes/link_1.STL" />
+    <mesh name="link_1_paint" file="visual/link_1_paint.msh" />
+    <mesh name="link_1_seal" file="visual/link_1_seal.msh" />
+    <mesh name="link_2" file="../meshes/link_2.STL" />
+    <mesh name="link_2_paint" file="visual/link_2_paint.msh" />
+    <mesh name="link_2_seal" file="visual/link_2_seal.msh" />
+    <mesh name="link_2_steel" file="visual/link_2_steel.msh" />
+    <mesh name="link_3" file="../meshes/link_3.STL" />
+    <mesh name="link_3_paint" file="visual/link_3_paint.msh" />
+    <mesh name="link_3_seal" file="visual/link_3_seal.msh" />
+    <mesh name="link_4" file="../meshes/link_4.STL" />
+    <mesh name="link_4_paint" file="visual/link_4_paint.msh" />
+    <mesh name="link_4_seal" file="visual/link_4_seal.msh" />
+    <mesh name="link_4_steel" file="visual/link_4_steel.msh" />
+    <mesh name="link_5" file="../meshes/link_5.STL" />
+    <mesh name="link_5_paint" file="visual/link_5_paint.msh" />
+    <mesh name="link_5_seal" file="visual/link_5_seal.msh" />
+    <mesh name="link_6" file="../meshes/link_6.STL" />
+    <mesh name="link_6_led" file="visual/link_6_led.msh" />
+    <mesh name="link_6_paint" file="visual/link_6_paint.msh" />
+    <mesh name="link_6_port" file="visual/link_6_port.msh" />
+    <mesh name="link_6_seal" file="visual/link_6_seal.msh" />
+    <mesh name="link_7" file="../meshes/link_7.STL" />
+    <mesh name="link_7_paint" file="visual/link_7_paint.msh" />
+    <mesh name="link_7_port" file="visual/link_7_port.msh" />
+    <mesh name="link_7_seal" file="visual/link_7_seal.msh" />
+    <mesh name="link_7_steel" file="visual/link_7_steel.msh" />
+  </asset>
+  <worldbody>
+    <body name="base_link" childclass="gsr">
+      <inertial mass="8.69" pos="-0.00004 0.00 0.10212" fullinertia="0.03233357 0.03230066 0.03124011 -0.00002824 0.00000119 -0.00000342" />
+      <geom name="base_link_collision" class="collision" mesh="base_link" />
+      <geom name="base_link_paint" class="visual" mesh="base_link_paint" material="GSR_RAL9003_Matte" />
+      <geom name="base_link_port" class="visual" mesh="base_link_port" material="GSR_Port_Titanium" />
+      <geom name="base_link_seal" class="visual" mesh="base_link_seal" material="GSR_Graphite_Seal" />
+      <geom name="base_link_steel" class="visual" mesh="base_link_steel" material="GSR_Satin_Steel" />
+      <body name="link_1" pos="0 0 0.315" quat="1 0 0 0">
+        <inertial mass="8.55" pos="-0.00004 -0.00155 -0.02056" fullinertia="0.038431 0.04073935 0.02565604 -0.00000365 -0.00001956 -0.00120353" />
+        <joint name="joint_1" range="-2.98 2.98" />
+        <geom name="link_1_collision" class="collision" mesh="link_1" />
+        <geom name="link_1_paint" class="visual" mesh="link_1_paint" material="GSR_RAL9003_Matte" />
+        <geom name="link_1_seal" class="visual" mesh="link_1_seal" material="GSR_Graphite_Seal" />
+        <body name="link_2" pos="0 0 0" quat="0.707106781186546 0.707106781186549 0 0">
+          <inertial mass="7.95" pos="-0.00004 0.15086 0.01806" fullinertia="0.07533872 0.02461186 0.07368937 0.0000075 -0.00000462 -0.01535260" />
+          <joint name="joint_2" range="-1.92 1.92" />
+          <geom name="link_2_collision" class="collision" mesh="link_2" />
+          <geom name="link_2_paint" class="visual" mesh="link_2_paint" material="GSR_RAL9003_Matte" />
+          <geom name="link_2_seal" class="visual" mesh="link_2_seal" material="GSR_Graphite_Seal" />
+          <geom name="link_2_steel" class="visual" mesh="link_2_steel" material="GSR_Satin_Steel" />
+          <body name="link_3" pos="0 0.460000000000004 0" quat="0.707106781186546 -0.707106781186549 0 0">
+            <inertial mass="6.61" pos="-0.00001 0.01072 -0.05106" fullinertia="0.0494027 0.04739052 0.01642042 -0.00000017 -0.0000006 -0.00282462" />
+            <joint name="joint_3" range="-2.89 2.89" />
+            <geom name="link_3_collision" class="collision" mesh="link_3" />
+            <geom name="link_3_paint" class="visual" mesh="link_3_paint" material="GSR_RAL9003_Matte" />
+            <geom name="link_3_seal" class="visual" mesh="link_3_seal" material="GSR_Graphite_Seal" />
+            <body name="link_4" pos="0 0 0" quat="0.707106781186546 0.707106781186549 0 0">
+              <inertial mass="3.3" pos="0.00001 0.10458 0.02172" fullinertia="0.02197769 0.00633688 0.02125050 0.00000187 -0.00000337 -0.00522354" />
+              <joint name="joint_4" range="-2.18 2.18" />
+              <geom name="link_4_collision" class="collision" mesh="link_4" />
+              <geom name="link_4_paint" class="visual" mesh="link_4_paint" material="GSR_RAL9003_Matte" />
+              <geom name="link_4_seal" class="visual" mesh="link_4_seal" material="GSR_Graphite_Seal" />
+              <geom name="link_4_steel" class="visual" mesh="link_4_steel" material="GSR_Satin_Steel" />
+              <body name="link_5" pos="0 0.460000000000001 0" quat="0.707106781186546 -0.707106781186549 0 0">
+                <inertial mass="2.2" pos="0.00 0.04848 -0.13349" fullinertia="0.02127773 0.02064548 0.00321146 -0.00000002 0.00000001 0.00386136" />
+                <joint name="joint_5" range="-2.98 2.98" />
+                <geom name="link_5_collision" class="collision" mesh="link_5" />
+                <geom name="link_5_paint" class="visual" mesh="link_5_paint" material="GSR_RAL9003_Matte" />
+                <geom name="link_5_seal" class="visual" mesh="link_5_seal" material="GSR_Graphite_Seal" />
+                <body name="link_6" pos="0 0 0" quat="0.707106781186546 0.707106781186549 0 0">
+                  <inertial mass="3.65" pos="0.04162 -0.00207 0.00119" fullinertia="0.00506282 0.01035174 0.01054845 -0.00021217 -0.00003169 -0.00004968" />
+                  <joint name="joint_6" range="-2.98 2.98" />
+                  <geom name="link_6_collision" class="collision" mesh="link_6" />
+                  <geom name="link_6_led" class="visual" mesh="link_6_led" material="GSR_Status_LED" />
+                  <geom name="link_6_paint" class="visual" mesh="link_6_paint" material="GSR_RAL9003_Matte" />
+                  <geom name="link_6_port" class="visual" mesh="link_6_port" material="GSR_Port_Titanium" />
+                  <geom name="link_6_seal" class="visual" mesh="link_6_seal" material="GSR_Graphite_Seal" />
+                  <body name="link_7" pos="0.0820000000000262 0.0975000000000006 9.99999999913292E-05" quat="0.707106781186546 -0.707106781186549 0 0">
+                    <inertial mass="0.42" pos="-0.00011 -0.00007 -0.0298960268183222" fullinertia="0.00033779 0.00033511 0.00041110 -0.00000132 0.00000105 0.00000059" />
+                    <joint name="joint_7" range="-2.98 2.98" />
+                    <geom name="link_7_collision" class="collision" mesh="link_7" />
+                    <geom name="link_7_paint" class="visual" mesh="link_7_paint" material="GSR_RAL9003_Matte" />
+                    <geom name="link_7_port" class="visual" mesh="link_7_port" material="GSR_Port_Titanium" />
+                    <geom name="link_7_seal" class="visual" mesh="link_7_seal" material="GSR_Graphite_Seal" />
+                    <geom name="link_7_steel" class="visual" mesh="link_7_steel" material="GSR_Satin_Steel" />
+                    <site name="ft_site" size="0.002" group="4" />
+                    <body name="link_8" pos="0 0.0 0" quat="1 0 0 0">
+                      <site name="tcp" size="0.002" group="4" />
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <position name="actuator_1" joint="joint_1" kp="20000" kv="500" ctrlrange="-2.98 2.98" />
+    <position name="actuator_2" joint="joint_2" kp="20000" kv="500" ctrlrange="-1.92 1.92" />
+    <position name="actuator_3" joint="joint_3" kp="20000" kv="500" ctrlrange="-2.89 2.89" />
+    <position name="actuator_4" joint="joint_4" kp="20000" kv="500" ctrlrange="-2.18 2.18" />
+    <position name="actuator_5" joint="joint_5" kp="20000" kv="500" ctrlrange="-2.98 2.98" />
+    <position name="actuator_6" joint="joint_6" kp="20000" kv="500" ctrlrange="-2.98 2.98" />
+    <position name="actuator_7" joint="joint_7" kp="20000" kv="500" ctrlrange="-2.98 2.98" />
+  </actuator>
+  <sensor>
+    <force name="force_sensor" site="ft_site" />
+    <torque name="torque_sensor" site="ft_site" />
+  </sensor>
+  <keyframe>
+    <key name="home" qpos="0 0 0 0 0 0 0" ctrl="0 0 0 0 0 0 0" />
+    <key name="display" qpos="0 0.06981317008 0 2.111848395 0 0.9599310886 0" ctrl="0 0.06981317008 0 2.111848395 0 0.9599310886 0" />
+  </keyframe>
+</mujoco>

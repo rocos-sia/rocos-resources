@@ -2,6 +2,8 @@
 
 ## 新增型号
 
+按[数据管理与型号接入规范](docs/resource-management.md)核对源资料、模型、绑定、主站与交付检查。可使用 [rocos-robot-onboarding](skills/rocos-robot-onboarding/SKILL.md) 辅助接入。
+
 在 `config/robots/<型号>/` 放入型号配置、URDF、mesh、硬件与主站资料，按需增加 `mjcf/`。目录内提供 README，写明型号、模型根/末端、关节与单位、文件作用、来源和适用场景。在 `config/robots/README.md` 与根 README 中增加索引。
 
 保留配置与资源之间的相对路径、mesh 文件名大小写和原始模型参数。型号通用数据放在 `robots/`，单台设备测得的数据放在 `devices/`。

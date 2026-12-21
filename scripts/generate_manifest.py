@@ -48,7 +48,7 @@ def file_type(path):
         return "maintenance_record"
     if suffix == ".urdf":
         return "urdf"
-    if suffix in {".stl", ".obj", ".dae", ".ply", ".off", ".glb", ".gltf"}:
+    if suffix in {".stl", ".obj", ".dae", ".ply", ".off", ".glb", ".gltf", ".msh"}:
         return "mesh"
     if suffix == ".xml":
         return "mjcf" if "mjcf" in parts else "ethercat_eni" if name.startswith("eni") else "xml"
