@@ -11,6 +11,7 @@
 | 资源 | 用途 | 说明 |
 | --- | --- | --- |
 | [GSR](config/robots/gsr/README.md) | 七轴医疗协作机械臂，末端六维力传感器 | [整机 GLB](config/robots/gsr/gsr.glb)、URDF、8 对 GLB/STL、硬件、ENI、ECM、IgH v2 与 [MuJoCo 仿真](config/robots/gsr/mjcf/README.md) |
+| [泰科 TB6-R3](config/robots/techsoft_tb6_r3/README.md) | 六轴协作机械臂 | [整机 GLB](config/robots/techsoft_tb6_r3/techsoft_tb6_r3.glb)、URDF、7 对 GLB/STL、硬件、ENI 与 ECM |
 | [Talon](config/robots/talon/README.md) | 七轴机械臂，ECM 与 MuJoCo 资料 | URDF、硬件参数、ENI、8 对 GLB/STL、MJCF |
 | [RCM](config/robots/rcm/README.md) | RCM 机械臂，MuJoCo 连接示例 | URDF、8 个驱动槽位、力传感器、9 个 STL、MJCF |
 | [talon_001](config/devices/talon_001/README.md) | Talon 设备档案 | 无工具启动配置、已有帧记录、标定归档目录 |

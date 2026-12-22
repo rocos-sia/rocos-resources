@@ -8,11 +8,8 @@
         <visual>
             <origin xyz="0 0 0" rpy="0 0 0"/>
             <geometry>
-                <mesh filename="package://techsoft_tb6_r3/meshes/base_link.STL"/>
+                <mesh filename="package://techsoft_tb6_r3/meshes/base_link.glb"/>
             </geometry>
-            <material name="">
-                <color rgba="1 1 1 1"/>
-            </material>
         </visual>
         <collision>
             <origin xyz="0 0 0" rpy="0 0 0"/>
@@ -25,11 +22,8 @@
         <visual>
             <origin xyz="0 0 0" rpy="0 0 0"/>
             <geometry>
-                <mesh filename="package://techsoft_tb6_r3/meshes/link_1.STL"/>
+                <mesh filename="package://techsoft_tb6_r3/meshes/link_1.glb"/>
             </geometry>
-            <material name="">
-                <color rgba="1 1 1 1"/>
-            </material>
         </visual>
         <collision>
             <origin xyz="0 0 0" rpy="0 0 0"/>
@@ -56,11 +50,8 @@
         <visual>
             <origin xyz="0 0 0" rpy="0 0 0"/>
             <geometry>
-                <mesh filename="package://techsoft_tb6_r3/meshes/link_2.STL"/>
+                <mesh filename="package://techsoft_tb6_r3/meshes/link_2.glb"/>
             </geometry>
-            <material name="">
-                <color rgba="1 1 1 1"/>
-            </material>
         </visual>
         <collision>
             <origin xyz="0 0 0" rpy="0 0 0"/>
@@ -87,11 +78,8 @@
         <visual>
             <origin xyz="0 0 0" rpy="0 0 0"/>
             <geometry>
-                <mesh filename="package://techsoft_tb6_r3/meshes/link_3.STL"/>
+                <mesh filename="package://techsoft_tb6_r3/meshes/link_3.glb"/>
             </geometry>
-            <material name="">
-                <color rgba="1 1 1 1"/>
-            </material>
         </visual>
         <collision>
             <origin xyz="0 0 0" rpy="0 0 0"/>
@@ -118,11 +106,8 @@
         <visual>
             <origin xyz="0 0 0" rpy="0 0 0"/>
             <geometry>
-                <mesh filename="package://techsoft_tb6_r3/meshes/link_4.STL"/>
+                <mesh filename="package://techsoft_tb6_r3/meshes/link_4.glb"/>
             </geometry>
-            <material name="">
-                <color rgba="1 1 1 1"/>
-            </material>
         </visual>
         <collision>
             <origin xyz="0 0 0"
@@ -150,11 +135,8 @@
         <visual>
             <origin xyz="0 0 0" rpy="0 0 0"/>
             <geometry>
-                <mesh filename="package://techsoft_tb6_r3/meshes/link_5.STL"/>
+                <mesh filename="package://techsoft_tb6_r3/meshes/link_5.glb"/>
             </geometry>
-            <material name="">
-                <color rgba="1 1 1 1"/>
-            </material>
         </visual>
         <collision>
             <origin xyz="0 0 0" rpy="0 0 0"/>
@@ -181,11 +163,8 @@
         <visual>
             <origin xyz="0 0 0" rpy="0 0 0"/>
             <geometry>
-                <mesh filename="package://techsoft_tb6_r3/meshes/link_6.STL"/>
+                <mesh filename="package://techsoft_tb6_r3/meshes/link_6.glb"/>
             </geometry>
-            <material name="">
-                <color rgba="1 1 1 1"/>
-            </material>
         </visual>
         <collision>
             <origin xyz="0 0 0" rpy="0 0 0"/>

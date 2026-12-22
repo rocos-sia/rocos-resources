@@ -3,6 +3,7 @@
 | 名称 | 型号入口 | 模型链 | 默认 App 后端 | 模型说明 |
 | --- | --- | --- | --- | --- |
 | [GSR](gsr/README.md) | `gsr/robot.yaml` | `base_link → link_8` | ECM（可选 IgH v2） | 7 轴、固定传感器帧、8 对 GLB/STL、ENI、整机预览与 [MJCF](gsr/mjcf/README.md) |
+| [泰科 TB6-R3](techsoft_tb6_r3/README.md) | `techsoft_tb6_r3/robot.yaml` | `base_link → link_6` | ECM | 6 轴、7 对 GLB/STL、ENI 与[整机预览](techsoft_tb6_r3/preview/tb6-r3.jpg) |
 | [Talon](talon/README.md) | `talon/robot.yaml` | `base_link → link_7` | ECM | 七个 revolute 关节、8 个 STL、ENI 与 MJCF |
 | [RCM](rcm/README.md) | `rcm/robot.yaml` | `base_link → Link_9` | MuJoCo | 8 个活动关节，其中两移动关节、两个 mimic；末端固定传感器 |
 

@@ -3,8 +3,8 @@
   "specification": "https://rocos-sia.feishu.cn/wiki/Wj2IwOm8BiYslfkxImicRpArn6g",
   "summary": {
     "resource_count": 14,
-    "file_count": 163,
-    "total_size_bytes": 57142335,
+    "file_count": 175,
+    "total_size_bytes": 63538553,
     "resource_types": {
       "config_template": 5,
       "device": 2,
@@ -14,21 +14,21 @@
     },
     "file_types": {
       "configuration": 6,
-      "data": 7,
+      "data": 9,
       "device_config": 2,
-      "documentation": 25,
+      "documentation": 26,
       "ethercat_eni": 3,
       "frame_records": 1,
       "hardware_config": 4,
       "license": 1,
       "master_config": 6,
-      "mesh": 83,
+      "mesh": 91,
       "mjcf": 7,
       "robot_config": 4,
       "simulation_config": 3,
       "source_notice": 2,
       "tool_config": 2,
-      "urdf": 7
+      "urdf": 8
     }
   },
   "resources": [
@@ -119,8 +119,8 @@
       "name": "techsoft_tb6_r3",
       "path": "config/robots/techsoft_tb6_r3",
       "entrypoint": "config/robots/techsoft_tb6_r3/robot.yaml",
-      "readme": null,
-      "file_count": 14
+      "readme": "config/robots/techsoft_tb6_r3/README.md",
+      "file_count": 26
     },
     {
       "id": "config/scripts",
@@ -180,16 +180,16 @@
       "path": "README.md",
       "type": "documentation",
       "format": "md",
-      "size_bytes": 5010,
-      "sha256": "e30cf169eda17865e404da6a3beee1fea9455975e7b6a5251ac81d6953584ab1",
+      "size_bytes": 5207,
+      "sha256": "d89b722a51eb5d3458b8b6359de51d9731de8325523dd18588d8f793a3b15469",
       "resource": null
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
       "type": "source_notice",
       "format": "md",
-      "size_bytes": 1686,
-      "sha256": "e127ff26de2e115c1771ed73098376d9642df2ff2667bd0795b9f85964380be5",
+      "size_bytes": 2060,
+      "sha256": "dff36e34664f7dccbc18f6abb3df9b1caf246f34457e0fc9972f33968a78552e",
       "resource": null
     },
     {
@@ -316,8 +316,8 @@
       "path": "config/robots/README.md",
       "type": "documentation",
       "format": "md",
-      "size_bytes": 1042,
-      "sha256": "a574ca1e418e334d26823398f574714ba5db5f92e77110afeaaaf9012776ffa7",
+      "size_bytes": 1235,
+      "sha256": "d8e58aba27c4500f411e5a3d4897a1b7ec4da9b40b433582e8226f378d4a6e50",
       "resource": null
     },
     {
@@ -1161,6 +1161,14 @@
       "resource": "config/robots/talon"
     },
     {
+      "path": "config/robots/techsoft_tb6_r3/README.md",
+      "type": "documentation",
+      "format": "md",
+      "size_bytes": 3049,
+      "sha256": "428f04426cb8e6f90eb52537924a30f97c04e502a88a1c24247d91bd51ab0f96",
+      "resource": "config/robots/techsoft_tb6_r3"
+    },
+    {
       "path": "config/robots/techsoft_tb6_r3/config.yaml",
       "type": "configuration",
       "format": "yaml",
@@ -1209,11 +1217,27 @@
       "resource": "config/robots/techsoft_tb6_r3"
     },
     {
+      "path": "config/robots/techsoft_tb6_r3/meshes/base_link.glb",
+      "type": "mesh",
+      "format": "glb",
+      "size_bytes": 432544,
+      "sha256": "49b1284dce752ba70a0ab05438faa78fbf9fdc0b3058df34a39bb85b0a8fd060",
+      "resource": "config/robots/techsoft_tb6_r3"
+    },
+    {
       "path": "config/robots/techsoft_tb6_r3/meshes/link_1.STL",
       "type": "mesh",
       "format": "stl",
       "size_bytes": 203484,
       "sha256": "6f996fb5f525f6bdaa10c66d2d3cc7fe739cf7064f64d48a243209d6129f190f",
+      "resource": "config/robots/techsoft_tb6_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tb6_r3/meshes/link_1.glb",
+      "type": "mesh",
+      "format": "glb",
+      "size_bytes": 209112,
+      "sha256": "8cfa564adb932221724b88e1deeec3f9073d48297b85bcea808a290cc880ac1b",
       "resource": "config/robots/techsoft_tb6_r3"
     },
     {
@@ -1225,11 +1249,27 @@
       "resource": "config/robots/techsoft_tb6_r3"
     },
     {
+      "path": "config/robots/techsoft_tb6_r3/meshes/link_2.glb",
+      "type": "mesh",
+      "format": "glb",
+      "size_bytes": 630264,
+      "sha256": "572f9c6f174e04bda01d2d457ea8325849083b4d793cd628ef821518c85867ff",
+      "resource": "config/robots/techsoft_tb6_r3"
+    },
+    {
       "path": "config/robots/techsoft_tb6_r3/meshes/link_3.STL",
       "type": "mesh",
       "format": "stl",
       "size_bytes": 307384,
       "sha256": "4025e7049b6c99a5b32994d637c518944594ef0ff8e204adfb20b4762ec37768",
+      "resource": "config/robots/techsoft_tb6_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tb6_r3/meshes/link_3.glb",
+      "type": "mesh",
+      "format": "glb",
+      "size_bytes": 633388,
+      "sha256": "95c14512de3be4e9f9f428982d828662e3376fee06f78eb4581e57d5738ab801",
       "resource": "config/robots/techsoft_tb6_r3"
     },
     {
@@ -1241,11 +1281,27 @@
       "resource": "config/robots/techsoft_tb6_r3"
     },
     {
+      "path": "config/robots/techsoft_tb6_r3/meshes/link_4.glb",
+      "type": "mesh",
+      "format": "glb",
+      "size_bytes": 229924,
+      "sha256": "63ff2c8cdaf1121fda595cb422ed695599b8a2d63229e851bbe7af63447f7c77",
+      "resource": "config/robots/techsoft_tb6_r3"
+    },
+    {
       "path": "config/robots/techsoft_tb6_r3/meshes/link_5.STL",
       "type": "mesh",
       "format": "stl",
       "size_bytes": 217884,
       "sha256": "4a654f05c01b8ef10c75f9c85282713b1b1e505f7d8f94193c4b104d59ec24be",
+      "resource": "config/robots/techsoft_tb6_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tb6_r3/meshes/link_5.glb",
+      "type": "mesh",
+      "format": "glb",
+      "size_bytes": 212856,
+      "sha256": "99b47928a5dbae5402b4231c2e67aad3facb90c8b417427e57941c1704d4f4c3",
       "resource": "config/robots/techsoft_tb6_r3"
     },
     {
@@ -1257,11 +1313,35 @@
       "resource": "config/robots/techsoft_tb6_r3"
     },
     {
+      "path": "config/robots/techsoft_tb6_r3/meshes/link_6.glb",
+      "type": "mesh",
+      "format": "glb",
+      "size_bytes": 1007352,
+      "sha256": "c83137787893e28c9461482c627c8d5ce940c90f9d04cb2158bca40595b32fd4",
+      "resource": "config/robots/techsoft_tb6_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tb6_r3/preview/tb6-r3.jpg",
+      "type": "data",
+      "format": "jpg",
+      "size_bytes": 332031,
+      "sha256": "3ec9c9dee91134f4760c76a32b49479df2766f9ec550998a18222df52c7b72e1",
+      "resource": "config/robots/techsoft_tb6_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tb6_r3/preview/wrist.jpg",
+      "type": "data",
+      "format": "jpg",
+      "size_bytes": 264262,
+      "sha256": "de84cf7f23bff7c5041227e6ecfb5b62b7a5ae8129fd1ecbc6249f9d04847ccf",
+      "resource": "config/robots/techsoft_tb6_r3"
+    },
+    {
       "path": "config/robots/techsoft_tb6_r3/robot.urdf",
       "type": "urdf",
       "format": "urdf",
-      "size_bytes": 7696,
-      "sha256": "0ab7e31f95cdaa3a40ab7f7a13987ca744b27f7e8ed85850175cd6b1653a3051",
+      "size_bytes": 7031,
+      "sha256": "5ffab40737950ef6c7e1a33a4bb48145d934594cb2511baecb851bb948a933d6",
       "resource": "config/robots/techsoft_tb6_r3"
     },
     {
@@ -1270,6 +1350,22 @@
       "format": "yaml",
       "size_bytes": 203,
       "sha256": "7071495832951a7f3d747bf2d6383d926c1a2f7fb3e5ccab440041136b04b249",
+      "resource": "config/robots/techsoft_tb6_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tb6_r3/source/robot.urdf",
+      "type": "urdf",
+      "format": "urdf",
+      "size_bytes": 7696,
+      "sha256": "0ab7e31f95cdaa3a40ab7f7a13987ca744b27f7e8ed85850175cd6b1653a3051",
+      "resource": "config/robots/techsoft_tb6_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tb6_r3/techsoft_tb6_r3.glb",
+      "type": "mesh",
+      "format": "glb",
+      "size_bytes": 2433612,
+      "sha256": "f841193fe01c52c6b70b6c6618a2855799329e62d93442ed2db88680e52cdf4b",
       "resource": "config/robots/techsoft_tb6_r3"
     },
     {
@@ -1324,8 +1420,8 @@
       "path": "config/tools/robotiq_2f85/LICENSE",
       "type": "license",
       "format": "text",
-      "size_bytes": 1524,
-      "sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8",
+      "size_bytes": 1553,
+      "sha256": "5deb29081533925fa54aa282f3e99eeb274111df0796394bd83be8cdfa0cbd96",
       "resource": "config/tools/robotiq_2f85"
     },
     {
