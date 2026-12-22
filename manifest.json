@@ -4,7 +4,7 @@
   "summary": {
     "resource_count": 14,
     "file_count": 175,
-    "total_size_bytes": 63538553,
+    "total_size_bytes": 63538524,
     "resource_types": {
       "config_template": 5,
       "device": 2,
@@ -1420,8 +1420,8 @@
       "path": "config/tools/robotiq_2f85/LICENSE",
       "type": "license",
       "format": "text",
-      "size_bytes": 1553,
-      "sha256": "5deb29081533925fa54aa282f3e99eeb274111df0796394bd83be8cdfa0cbd96",
+      "size_bytes": 1524,
+      "sha256": "a47544ef0ad645c587e46348dc10e68b89c3e74732bd124c005cfcd8ede3b3b8",
       "resource": "config/tools/robotiq_2f85"
     },
     {
