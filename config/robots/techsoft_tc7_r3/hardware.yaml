@@ -1,0 +1,219 @@
+# IgH 专用，名称和顺序对应 tc7_pdo.yaml。速度按 TC7-R3 官网换算，effort 暂按模组平均负载转矩。
+# 位置及速度分项换算，力矩比例 1.0 待实测。无独立负载力矩输入。
+hardware:
+  - id: 0
+    type: driver
+    joint_name: joint_1
+    torque_source: load_torque
+    limit:
+      lower: -3.1415
+      upper: 3.1415
+      vel: 2.617993
+      acc: 10.0
+      jerk: 150.0
+      effort: 48
+    transform:
+      ratio: 1.0
+      offset_pos_cnt: 0
+      pos_per_unit: 20860.757
+      vel_per_unit: 6111549.9
+      torque_per_unit: 1.0
+      load_torque_per_unit: 1.0
+      user_unit_name: rad
+    inputs:
+      status_word: Status Word
+      position_actual_value: Position Actual Value
+      velocity_actual_value: Velocity Actual Value
+      torque_actual_value: Torque Actual Value
+    outputs:
+      control_word: Control Word
+      mode_of_operation: Mode of Operation
+      target_position: Target Position
+      target_velocity: Target Velocity
+      target_torque: Target Torque
+
+  - id: 1
+    type: driver
+    joint_name: joint_2
+    torque_source: load_torque
+    limit:
+      lower: -2.3911
+      upper: 2.3911
+      vel: 2.617993
+      acc: 10.0
+      jerk: 150.0
+      effort: 48
+    transform:
+      ratio: 1.0
+      offset_pos_cnt: 0
+      pos_per_unit: 20860.757
+      vel_per_unit: 6111549.9
+      torque_per_unit: 1.0
+      load_torque_per_unit: 1.0
+      user_unit_name: rad
+    inputs:
+      status_word: Status Word
+      position_actual_value: Position Actual Value
+      velocity_actual_value: Velocity Actual Value
+      torque_actual_value: Torque Actual Value
+    outputs:
+      control_word: Control Word
+      mode_of_operation: Mode of Operation
+      target_position: Target Position
+      target_velocity: Target Velocity
+      target_torque: Target Torque
+
+  - id: 2
+    type: driver
+    joint_name: joint_3
+    torque_source: load_torque
+    limit:
+      lower: -3.1415
+      upper: 3.1415
+      vel: 3.141592
+      acc: 10.0
+      jerk: 150.0
+      effort: 40
+    transform:
+      ratio: 1.0
+      offset_pos_cnt: 0
+      pos_per_unit: 20860.757
+      vel_per_unit: 5092958.3
+      torque_per_unit: 1.0
+      load_torque_per_unit: 1.0
+      user_unit_name: rad
+    inputs:
+      status_word: Status Word
+      position_actual_value: Position Actual Value
+      velocity_actual_value: Velocity Actual Value
+      torque_actual_value: Torque Actual Value
+    outputs:
+      control_word: Control Word
+      mode_of_operation: Mode of Operation
+      target_position: Target Position
+      target_velocity: Target Velocity
+      target_torque: Target Torque
+
+  - id: 3
+    type: driver
+    joint_name: joint_4
+    torque_source: load_torque
+    limit:
+      lower: -2.5656
+      upper: 2.5656
+      vel: 3.141592
+      acc: 10.0
+      jerk: 150.0
+      effort: 40
+    transform:
+      ratio: 1.0
+      offset_pos_cnt: 0
+      pos_per_unit: 20860.757
+      vel_per_unit: 5092958.3
+      torque_per_unit: 1.0
+      load_torque_per_unit: 1.0
+      user_unit_name: rad
+    inputs:
+      status_word: Status Word
+      position_actual_value: Position Actual Value
+      velocity_actual_value: Velocity Actual Value
+      torque_actual_value: Torque Actual Value
+    outputs:
+      control_word: Control Word
+      mode_of_operation: Mode of Operation
+      target_position: Target Position
+      target_velocity: Target Velocity
+      target_torque: Target Torque
+
+  - id: 4
+    type: driver
+    joint_name: joint_5
+    torque_source: load_torque
+    limit:
+      lower: -3.1415
+      upper: 3.1415
+      vel: 3.351032
+      acc: 10.0
+      jerk: 150.0
+      effort: 7
+    transform:
+      ratio: 1.0
+      offset_pos_cnt: 0
+      pos_per_unit: 20860.757
+      vel_per_unit: 5092958.3
+      torque_per_unit: 1.0
+      load_torque_per_unit: 1.0
+      user_unit_name: rad
+    inputs:
+      status_word: Status Word
+      position_actual_value: Position Actual Value
+      velocity_actual_value: Velocity Actual Value
+      torque_actual_value: Torque Actual Value
+    outputs:
+      control_word: Control Word
+      mode_of_operation: Mode of Operation
+      target_position: Target Position
+      target_velocity: Target Velocity
+      target_torque: Target Torque
+
+  - id: 5
+    type: driver
+    joint_name: joint_6
+    torque_source: load_torque
+    limit:
+      lower: -2.2166
+      upper: 2.2166
+      vel: 3.351032
+      acc: 10.0
+      jerk: 150.0
+      effort: 7
+    transform:
+      ratio: 1.0
+      offset_pos_cnt: 0
+      pos_per_unit: 20860.757
+      vel_per_unit: 5092958.3
+      torque_per_unit: 1.0
+      load_torque_per_unit: 1.0
+      user_unit_name: rad
+    inputs:
+      status_word: Status Word
+      position_actual_value: Position Actual Value
+      velocity_actual_value: Velocity Actual Value
+      torque_actual_value: Torque Actual Value
+    outputs:
+      control_word: Control Word
+      mode_of_operation: Mode of Operation
+      target_position: Target Position
+      target_velocity: Target Velocity
+      target_torque: Target Torque
+
+  - id: 6
+    type: driver
+    joint_name: joint_7
+    torque_source: load_torque
+    limit:
+      lower: -3.1415
+      upper: 3.1415
+      vel: 3.351032
+      acc: 10.0
+      jerk: 150.0
+      effort: 7
+    transform:
+      ratio: 1.0
+      offset_pos_cnt: 0
+      pos_per_unit: 20860.757
+      vel_per_unit: 5092958.3
+      torque_per_unit: 1.0
+      load_torque_per_unit: 1.0
+      user_unit_name: rad
+    inputs:
+      status_word: Status Word
+      position_actual_value: Position Actual Value
+      velocity_actual_value: Velocity Actual Value
+      torque_actual_value: Torque Actual Value
+    outputs:
+      control_word: Control Word
+      mode_of_operation: Mode of Operation
+      target_position: Target Position
+      target_velocity: Target Velocity
+      target_torque: Target Torque

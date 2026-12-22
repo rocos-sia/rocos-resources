@@ -1,5 +1,6 @@
 * text=auto
 *.md text eol=lf
+LICENSE text eol=lf
 *.yaml text eol=lf
 *.yml text eol=lf
 *.urdf text eol=lf
@@ -11,6 +12,10 @@
 *.glb binary
 *.msh binary
 config/robots/gsr/source/robot.urdf -text
+config/robots/techsoft_tc7_r3/source/robot.urdf -text
+config/robots/techsoft_tc7_r3/source/tc7_pdo.yaml -text
+config/robots/techsoft_tc7_r3/TK7_eni.xml -text
+config/robots/techsoft_tc7_r3/source/TK7io_eni.xml -text
 *.npz binary
 *.npy binary
 *.png binary

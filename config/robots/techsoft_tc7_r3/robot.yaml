@@ -1,0 +1,11 @@
+schema_version: 1
+name: techsoft_tc7_r3
+package_version: "1.0.0"
+urdf: robot.urdf
+base_link: base_link
+tip_link: link_7
+ecat_id: 0
+# ECM 备用组合为 ecm/hardware.yaml、ecm 和 ecm.yaml，须同时切换。
+hardware_config: hardware.yaml
+master_type: igh
+master_config: igh.yaml

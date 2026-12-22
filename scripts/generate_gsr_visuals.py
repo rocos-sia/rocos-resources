@@ -15,7 +15,7 @@ FINISHES = {
 }
 
 
-def split_glb(path):
+def split_glb(path, finishes=FINISHES):
     raw = path.read_bytes()
     magic, version, size, length, kind = struct.unpack_from("<4sIII4s", raw)
     if (magic, version, size, kind) != (b"glTF", 2, len(raw), b"JSON"):
@@ -45,7 +45,7 @@ def split_glb(path):
 
     for part in doc["meshes"][node["mesh"]]["primitives"]:
         material = doc["materials"][part["material"]]
-        finish = FINISHES[material["name"]]
+        finish = finishes[material["name"]]
         attrs = part["attributes"]
         points = read(attrs["POSITION"], "VEC3")
         normals = read(attrs["NORMAL"], "VEC3")
@@ -74,16 +74,16 @@ def split_glb(path):
         yield f"{path.stem}_{finish}.msh", data
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
+def generate(root, names, finishes, description):
+    parser = argparse.ArgumentParser(description=description)
     parser.add_argument("--check", action="store_true", help="compare output without writing")
     args = parser.parse_args()
-    output = ROOT / "mjcf/visual"
+    output = root / "mjcf/visual"
     if not args.check:
         output.mkdir(parents=True, exist_ok=True)
     files = set()
-    for name in ["base_link"] + [f"link_{i}" for i in range(1, 8)]:
-        for filename, data in split_glb(ROOT / f"meshes/{name}.glb"):
+    for name in names:
+        for filename, data in split_glb(root / f"meshes/{name}.glb", finishes):
             target = output / filename
             if target in files:
                 parser.error(f"multiple primitives for {target}")
@@ -96,7 +96,11 @@ def main():
     extra = set(output.glob("*.msh")) - files
     if extra:
         parser.error(f"obsolete meshes, review manually: {sorted(extra)}")
-    print(f"{len(files)} GSR visual assets {'verified' if args.check else 'written'}")
+    print(f"{len(files)} {root.name} visual assets {'verified' if args.check else 'written'}")
+
+
+def main():
+    generate(ROOT, ["base_link"] + [f"link_{i}" for i in range(1, 8)], FINISHES, __doc__)
 
 
 if __name__ == "__main__":

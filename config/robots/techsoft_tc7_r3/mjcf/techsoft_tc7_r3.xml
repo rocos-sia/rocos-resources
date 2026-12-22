@@ -1,0 +1,140 @@
+<mujoco model="techsoft_tc7_r3">
+  <compiler angle="radian" autolimits="true" inertiafromgeom="false" />
+  <option timestep="0.001" integrator="implicitfast" />
+  <default>
+    <default class="visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="2" mass="0" />
+    </default>
+    <default class="collision">
+      <geom type="mesh" contype="2" conaffinity="1" group="3" mass="0" rgba="0.14 0.62 0.89 0.32" />
+    </default>
+  </default>
+  <asset>
+    <material name="porcelain" rgba=".957 .961 .953 1" specular=".32" shininess=".36" />
+    <material name="jade" rgba=".098 .396 .22 1" specular=".23" shininess=".27" />
+    <material name="seal" rgba=".125 .157 .169 1" specular=".08" shininess=".13" />
+    <material name="steel" rgba=".698 .729 .765 1" specular=".74" shininess=".47" />
+    <material name="satin" rgba=".769 .784 .800 1" specular=".64" shininess=".35" />
+    <material name="turned" rgba=".847 .851 .851 1" specular=".79" shininess=".48" />
+    <material name="socket" rgba=".224 .239 .263 1" specular=".35" shininess=".27" />
+    <mesh name="base_link" file="../meshes/base_link.STL" />
+    <mesh name="base_link_jade" file="visual/base_link_jade.msh" />
+    <mesh name="base_link_porcelain" file="visual/base_link_porcelain.msh" />
+    <mesh name="base_link_seal" file="visual/base_link_seal.msh" />
+    <mesh name="base_link_socket" file="visual/base_link_socket.msh" />
+    <mesh name="base_link_steel" file="visual/base_link_steel.msh" />
+    <mesh name="link_1" file="../meshes/Link1.STL" />
+    <mesh name="Link1_jade" file="visual/Link1_jade.msh" />
+    <mesh name="Link1_porcelain" file="visual/Link1_porcelain.msh" />
+    <mesh name="Link1_seal" file="visual/Link1_seal.msh" />
+    <mesh name="link_2" file="../meshes/Link2.STL" />
+    <mesh name="Link2_jade" file="visual/Link2_jade.msh" />
+    <mesh name="Link2_porcelain" file="visual/Link2_porcelain.msh" />
+    <mesh name="Link2_seal" file="visual/Link2_seal.msh" />
+    <mesh name="link_3" file="../meshes/Link3.STL" />
+    <mesh name="Link3_jade" file="visual/Link3_jade.msh" />
+    <mesh name="Link3_porcelain" file="visual/Link3_porcelain.msh" />
+    <mesh name="Link3_seal" file="visual/Link3_seal.msh" />
+    <mesh name="link_4" file="../meshes/Link4.STL" />
+    <mesh name="Link4_jade" file="visual/Link4_jade.msh" />
+    <mesh name="Link4_porcelain" file="visual/Link4_porcelain.msh" />
+    <mesh name="Link4_seal" file="visual/Link4_seal.msh" />
+    <mesh name="link_5" file="../meshes/Link5.STL" />
+    <mesh name="Link5_jade" file="visual/Link5_jade.msh" />
+    <mesh name="Link5_porcelain" file="visual/Link5_porcelain.msh" />
+    <mesh name="Link5_seal" file="visual/Link5_seal.msh" />
+    <mesh name="link_6" file="../meshes/Link6.STL" />
+    <mesh name="Link6_jade" file="visual/Link6_jade.msh" />
+    <mesh name="Link6_porcelain" file="visual/Link6_porcelain.msh" />
+    <mesh name="Link6_seal" file="visual/Link6_seal.msh" />
+    <mesh name="link_7" file="../meshes/Link7.STL" />
+    <mesh name="Link7_satin" file="visual/Link7_satin.msh" />
+    <mesh name="Link7_seal" file="visual/Link7_seal.msh" />
+    <mesh name="Link7_socket" file="visual/Link7_socket.msh" />
+    <mesh name="Link7_steel" file="visual/Link7_steel.msh" />
+    <mesh name="Link7_turned" file="visual/Link7_turned.msh" />
+  </asset>
+  <worldbody>
+    <body name="base_link">
+      <inertial pos="0.00042812908419268 -1.65094491676426E-05 0.0387766451313615" mass="0.95720819718381704" fullinertia="0.0011156261089435227 0.0011040307466463723 0.0012090861829034727 1.4370931138611612e-7 0.000010298014445477507 -4.0416829653010525e-7" />
+      <geom class="collision" name="base_link_collision" mesh="base_link" />
+      <geom class="visual" name="base_link_jade" mesh="base_link_jade" material="jade" />
+      <geom class="visual" name="base_link_porcelain" mesh="base_link_porcelain" material="porcelain" />
+      <geom class="visual" name="base_link_seal" mesh="base_link_seal" material="seal" />
+      <geom class="visual" name="base_link_socket" mesh="base_link_socket" material="socket" />
+      <geom class="visual" name="base_link_steel" mesh="base_link_steel" material="steel" />
+      <body name="link_1" pos="0 0 0.0823" quat="2.6794896585029e-08 0 0 1">
+        <inertial pos="-2.20212348002332E-06 0.0156916247453043 0.0809537615689704" mass="1.3495035801557364" fullinertia="0.0040906663072827543 0.0040653700840991420 0.0012852865245206269 -1.6238266387315848e-7 -4.5507901478007201e-8 -0.00063410791456843267" />
+        <joint name="joint_1" type="hinge" axis="0 0 -1" range="-3.1415 3.1415" />
+        <geom class="collision" name="link_1_collision" mesh="link_1" />
+        <geom class="visual" name="Link1_jade" mesh="Link1_jade" material="jade" />
+        <geom class="visual" name="Link1_porcelain" mesh="Link1_porcelain" material="porcelain" />
+        <geom class="visual" name="Link1_seal" mesh="Link1_seal" material="seal" />
+        <body name="link_2" pos="0 -0.0105 0.1263" quat="0.70710548251124 0.70710807985947 0 0">
+          <inertial pos="-1.21493643904945E-05 0.0919561858912101 0.0102373235118796" mass="1.5025316960893401" fullinertia="0.0086211409589954097 0.0014639375796644280 0.0084531256505816529 -0.0000020551109373420626 1.9865290633187631e-7 0.0015098587499143606" />
+          <joint name="joint_2" type="hinge" axis="0 0 -1" range="-2.3911 2.3911" />
+          <geom class="collision" name="link_2_collision" mesh="link_2" />
+          <geom class="visual" name="Link2_jade" mesh="Link2_jade" material="jade" />
+          <geom class="visual" name="Link2_porcelain" mesh="Link2_porcelain" material="porcelain" />
+          <geom class="visual" name="Link2_seal" mesh="Link2_seal" material="seal" />
+          <body name="link_3" pos="0 0.1955 -0.0085" quat="0.70710548251124 -0.70710807985947 0 0">
+            <inertial pos="1.08359934578556E-05 -0.0187424086267603 0.102608788331855" mass="1.5024741349840683" fullinertia="0.0086196792665395310 0.0084635789061291336 0.0014518401797404368 2.0759418129399847e-7 -0.0000018177990513422731 0.0015084347140221516" />
+            <joint name="joint_3" type="hinge" axis="0 0 -1" range="-3.1415 3.1415" />
+            <geom class="collision" name="link_3_collision" mesh="link_3" />
+            <geom class="visual" name="Link3_jade" mesh="Link3_jade" material="jade" />
+            <geom class="visual" name="Link3_porcelain" mesh="Link3_porcelain" material="porcelain" />
+            <geom class="visual" name="Link3_seal" mesh="Link3_seal" material="seal" />
+            <body name="link_4" pos="0 -0.0075 0.1945" quat="0.70710548251124 -0.70710807985947 0 0">
+              <inertial pos="-7.72237360151551E-07 -0.0708254171205411 0.024515507954195" mass="1.5074684972413436" fullinertia="0.0084919598575571042 0.0012509901979159846 0.0084224023439356866 3.0669083296242477e-8 3.3956699414836545e-8 -0.0010431364835178977" />
+              <joint name="joint_4" type="hinge" axis="0 0 1" range="-2.5656 2.5656" />
+              <geom class="collision" name="link_4_collision" mesh="link_4" />
+              <geom class="visual" name="Link4_jade" mesh="Link4_jade" material="jade" />
+              <geom class="visual" name="Link4_porcelain" mesh="Link4_porcelain" material="porcelain" />
+              <geom class="visual" name="Link4_seal" mesh="Link4_seal" material="seal" />
+              <body name="link_5" pos="0 -0.189 0.0095" quat="0.70710548251124 0.70710807985947 0 0">
+                <inertial pos="-1.27501936146238E-05 0.0130911955174951 0.0675660872931558" mass="0.86307726882147356" fullinertia="0.0018171556069561252 0.0017948052444865911 0.00063814865294823016 -3.4039426284554007e-7 -7.6751472380441018e-7 -0.00026066645332988243" />
+                <joint name="joint_5" type="hinge" axis="0 0 -1" range="-3.1415 3.1415" />
+                <geom class="collision" name="link_5_collision" mesh="link_5" />
+                <geom class="visual" name="Link5_jade" mesh="Link5_jade" material="jade" />
+                <geom class="visual" name="Link5_porcelain" mesh="Link5_porcelain" material="porcelain" />
+                <geom class="visual" name="Link5_seal" mesh="Link5_seal" material="seal" />
+                <body name="link_6" pos="0 -0.0114 0.1002" quat="0.70710548251124 0.70710807985947 0 0">
+                  <inertial pos="-5.65236122702609E-06 0.0534714161281222 0.004431081235741" mass="0.85342395863886931" fullinertia="0.0022529883348729306 0.00071976941960654861 0.0021443640118771465 -3.5888181604633952e-8 -4.7038107168108064e-8 0.00052705749446854294" />
+                  <joint name="joint_6" type="hinge" axis="0 0 -1" range="-2.2166 2.2166" />
+                  <geom class="collision" name="link_6_collision" mesh="link_6" />
+                  <geom class="visual" name="Link6_jade" mesh="Link6_jade" material="jade" />
+                  <geom class="visual" name="Link6_porcelain" mesh="Link6_porcelain" material="porcelain" />
+                  <geom class="visual" name="Link6_seal" mesh="Link6_seal" material="seal" />
+                  <body name="link_7" pos="0 0.1208 -0.0114" quat="0.70710548251124 -0.70710807985947 0 0">
+                    <inertial pos="-0.000200872774793521 4.41883767489635E-06 0.0275983313206918" mass="0.46431266688535171" fullinertia="0.00030064781911307282 0.00030373602192880522 0.00035471881417329949 9.5117257223567313e-9 0.0000021727180129173133 5.1536084750030164e-8" />
+                    <joint name="joint_7" type="hinge" axis="0 0 -1" range="-3.1415 3.1415" />
+                    <geom class="collision" name="link_7_collision" mesh="link_7" />
+                    <geom class="visual" name="Link7_satin" mesh="Link7_satin" material="satin" />
+                    <geom class="visual" name="Link7_seal" mesh="Link7_seal" material="seal" />
+                    <geom class="visual" name="Link7_socket" mesh="Link7_socket" material="socket" />
+                    <geom class="visual" name="Link7_steel" mesh="Link7_steel" material="steel" />
+                    <geom class="visual" name="Link7_turned" mesh="Link7_turned" material="turned" />
+                    <site name="flange" pos="0 0 0.06" size="0.002" rgba="0 0 0 0" />
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <position name="actuator_1" joint="joint_1" kp="12000" kv="250" ctrlrange="-3.1415 3.1415" forcerange="-48 48" />
+    <position name="actuator_2" joint="joint_2" kp="12000" kv="250" ctrlrange="-2.3911 2.3911" forcerange="-48 48" />
+    <position name="actuator_3" joint="joint_3" kp="6000" kv="110" ctrlrange="-3.1415 3.1415" forcerange="-40 40" />
+    <position name="actuator_4" joint="joint_4" kp="6000" kv="110" ctrlrange="-2.5656 2.5656" forcerange="-40 40" />
+    <position name="actuator_5" joint="joint_5" kp="1200" kv="23" ctrlrange="-3.1415 3.1415" forcerange="-7 7" />
+    <position name="actuator_6" joint="joint_6" kp="1200" kv="23" ctrlrange="-2.2166 2.2166" forcerange="-7 7" />
+    <position name="actuator_7" joint="joint_7" kp="500" kv="8" ctrlrange="-3.1415 3.1415" forcerange="-7 7" />
+  </actuator>
+  <keyframe>
+    <key name="home" qpos="0 0 0 0 0 0 0" ctrl="0 0 0 0 0 0 0" />
+    <key name="display" qpos="0 -0.55850536063819 0.13962634015955 1.3439035240356 -0.24434609527921 -1.9373154697137 0.31415926535898" ctrl="0 -0.55850536063819 0.13962634015955 1.3439035240356 -0.24434609527921 -1.9373154697137 0.31415926535898" />
+  </keyframe>
+</mujoco>

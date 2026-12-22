@@ -1,0 +1,22 @@
+<mujoco model="TC7-R3 scene">
+  <include file="techsoft_tc7_r3.xml"/>
+  <statistic center="0 0 0.55" extent="1.35"/>
+  <visual>
+    <global azimuth="120" elevation="-14" offwidth="1200" offheight="1200"/>
+    <headlight ambient=".38 .38 .39" diffuse=".2 .2 .2" specular=".08 .08 .08"/>
+    <rgba haze=".18 .23 .28 1"/>
+    <map znear=".01"/>
+  </visual>
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1=".065 .09 .13" rgb2=".23 .28 .32" width="512" height="3072"/>
+    <texture type="2d" name="tiles" builtin="checker" rgb1=".15 .19 .23" rgb2=".17 .21 .25" width="256" height="256"/>
+    <material name="stage" texture="tiles" texuniform="true" texrepeat="2 2" reflectance=".08" specular=".08"/>
+  </asset>
+  <worldbody>
+    <light name="key" pos="-1 -1.4 2" dir=".55 .7 -.95" directional="true" diffuse=".48 .47 .45" specular=".5 .47 .44" castshadow="false"/>
+    <light name="rim" pos="1 1 1.5" dir="-.75 -.75 -.5" directional="true" diffuse=".35 .38 .42" specular=".46 .52 .58" castshadow="false"/>
+    <geom name="floor" type="plane" size="0 0 .05" material="stage" contype="1" conaffinity="2"/>
+    <camera name="overview" pos="1.2 -2.4 1.15" xyaxes="2 1 0 -.6 1.2 6" fovy="28"/>
+    <camera name="display" pos="1.68 -2.35 1.06" xyaxes="2.35 1.59 0 -1.0335 1.5275 8.0506" fovy="20"/>
+  </worldbody>
+</mujoco>

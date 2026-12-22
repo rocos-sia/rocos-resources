@@ -51,7 +51,9 @@ def file_type(path):
     if suffix in {".stl", ".obj", ".dae", ".ply", ".off", ".glb", ".gltf", ".msh"}:
         return "mesh"
     if suffix == ".xml":
-        return "mjcf" if "mjcf" in parts else "ethercat_eni" if name.startswith("eni") else "xml"
+        if "mjcf" in parts:
+            return "mjcf"
+        return "ethercat_eni" if name.startswith("eni") or name.endswith("_eni.xml") else "xml"
     if suffix in {".yaml", ".yml"}:
         return {
             "robot.yaml": "robot_config",

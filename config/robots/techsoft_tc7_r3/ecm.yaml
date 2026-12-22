@@ -1,0 +1,20 @@
+# 备用七站 RDM 拓扑。网卡、实例及 CPU 为部署占位，授权留空。
+master:
+  eni: TK7_eni.xml
+  id: 0
+  duration: 0
+  cycle: 1000  # μs
+  verbose: diagnostic
+  cpuidx: 0
+  perf: timing
+  sp: null
+  log: ''
+  dcmmode: bus_shift
+  ctloff: false
+  link: IntelGbe
+  instance: 1
+  mode: polling
+  state: preop
+  license: ''
+  maxbusslaves: 256
+  mbxsrv: null

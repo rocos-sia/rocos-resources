@@ -1,0 +1,7 @@
+# rocos-mujoco v3，须支持位置和速度的独立比例。
+model: scene.xml
+hardware_config: ../hardware.yaml
+ecat_id: 0
+cycle_time_us: 1000.0
+duration_sec: -1.0
+visualize: true

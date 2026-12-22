@@ -2,33 +2,33 @@
   "schema_version": 1,
   "specification": "https://rocos-sia.feishu.cn/wiki/Wj2IwOm8BiYslfkxImicRpArn6g",
   "summary": {
-    "resource_count": 14,
-    "file_count": 175,
-    "total_size_bytes": 63538524,
+    "resource_count": 15,
+    "file_count": 240,
+    "total_size_bytes": 81994825,
     "resource_types": {
       "config_template": 5,
       "device": 2,
-      "robot": 4,
+      "robot": 5,
       "script_collection": 1,
       "tool": 2
     },
     "file_types": {
-      "configuration": 6,
-      "data": 9,
+      "configuration": 7,
+      "data": 13,
       "device_config": 2,
-      "documentation": 26,
-      "ethercat_eni": 3,
+      "documentation": 28,
+      "ethercat_eni": 5,
       "frame_records": 1,
-      "hardware_config": 4,
+      "hardware_config": 6,
       "license": 1,
-      "master_config": 6,
-      "mesh": 91,
-      "mjcf": 7,
-      "robot_config": 4,
-      "simulation_config": 3,
+      "master_config": 9,
+      "mesh": 136,
+      "mjcf": 9,
+      "robot_config": 5,
+      "simulation_config": 4,
       "source_notice": 2,
       "tool_config": 2,
-      "urdf": 8
+      "urdf": 10
     }
   },
   "resources": [
@@ -123,6 +123,15 @@
       "file_count": 26
     },
     {
+      "id": "config/robots/techsoft_tc7_r3",
+      "type": "robot",
+      "name": "techsoft_tc7_r3",
+      "path": "config/robots/techsoft_tc7_r3",
+      "entrypoint": "config/robots/techsoft_tc7_r3/robot.yaml",
+      "readme": "config/robots/techsoft_tc7_r3/README.md",
+      "file_count": 65
+    },
+    {
       "id": "config/scripts",
       "type": "script_collection",
       "name": "scripts",
@@ -180,24 +189,24 @@
       "path": "README.md",
       "type": "documentation",
       "format": "md",
-      "size_bytes": 5207,
-      "sha256": "d89b722a51eb5d3458b8b6359de51d9731de8325523dd18588d8f793a3b15469",
+      "size_bytes": 5462,
+      "sha256": "f2880f361bc872b0c22ebcf9d4ee1967076234ceb5d23d49ae65cbfd2f1c64a9",
       "resource": null
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
       "type": "source_notice",
       "format": "md",
-      "size_bytes": 2060,
-      "sha256": "dff36e34664f7dccbc18f6abb3df9b1caf246f34457e0fc9972f33968a78552e",
+      "size_bytes": 2567,
+      "sha256": "e281a9795ff2c39d4370fd51babefe75ccaf5634da2069243618b201d3822d70",
       "resource": null
     },
     {
       "path": "config/README.md",
       "type": "documentation",
       "format": "md",
-      "size_bytes": 3482,
-      "sha256": "3d94ebf0a9d9a79997ee227e48ddaaa8b9344fb137faf042924a4923735e4419",
+      "size_bytes": 3689,
+      "sha256": "48d66b13039a7034fa63b544d9e866e7e0dbb19eb55590438d516fd5b4a53e69",
       "resource": null
     },
     {
@@ -316,8 +325,8 @@
       "path": "config/robots/README.md",
       "type": "documentation",
       "format": "md",
-      "size_bytes": 1235,
-      "sha256": "d8e58aba27c4500f411e5a3d4897a1b7ec4da9b40b433582e8226f378d4a6e50",
+      "size_bytes": 1487,
+      "sha256": "ea199e065f38887848a24671c24d8e14e2c64049ad0cfeb40955bb9d2423f946",
       "resource": null
     },
     {
@@ -1367,6 +1376,526 @@
       "size_bytes": 2433612,
       "sha256": "f841193fe01c52c6b70b6c6618a2855799329e62d93442ed2db88680e52cdf4b",
       "resource": "config/robots/techsoft_tb6_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/README.md",
+      "type": "documentation",
+      "format": "md",
+      "size_bytes": 7433,
+      "sha256": "fec43c7a3980b97c1ae14f20696fe62da5f5f7bbca1b1f0586c8b6d05720a935",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/TK7_eni.xml",
+      "type": "ethercat_eni",
+      "format": "xml",
+      "size_bytes": 175908,
+      "sha256": "fe26759689973a3ef77b8b066f5a268e3bc3336f0aefa991bcf606134fc5d6b2",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/ecm.yaml",
+      "type": "master_config",
+      "format": "yaml",
+      "size_bytes": 373,
+      "sha256": "8f0561faa1b2a773650a482de103855aaf5e52fa4ceae77bbcef930f622a3cba",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/ecm/hardware.yaml",
+      "type": "hardware_config",
+      "format": "yaml",
+      "size_bytes": 5905,
+      "sha256": "b9529912b89c0f44501affd652a6f2753506e69f18584ab28c0f801f06e832f9",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/hardware.yaml",
+      "type": "hardware_config",
+      "format": "yaml",
+      "size_bytes": 5830,
+      "sha256": "7bbf8d91e07167d7ca252f20cf16bb01c5fa363f7e22cefbe40e50a95d94fa33",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/igh.yaml",
+      "type": "master_config",
+      "format": "yaml",
+      "size_bytes": 7825,
+      "sha256": "18a1ca0a0d276820fa2e0ea360f400cac662992fa058ab9b4769a3051fe3585b",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/master.yaml",
+      "type": "master_config",
+      "format": "yaml",
+      "size_bytes": 139,
+      "sha256": "099ed3d7d94091864e9894a746a6b1bfb2914bf1a0e88e5b2dac51857aa0e287",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/meshes/Link1.STL",
+      "type": "mesh",
+      "format": "stl",
+      "size_bytes": 767184,
+      "sha256": "4e5d737274685f71ec1255cd34bac7e1fe71e91ea7d2098f24b3b8cd6cef65b9",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/meshes/Link1.glb",
+      "type": "mesh",
+      "format": "glb",
+      "size_bytes": 584308,
+      "sha256": "18c6aec2e3fba66c436e364be0214f9b58cfdd61fdc146f2701e397ea27dcea5",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/meshes/Link2.STL",
+      "type": "mesh",
+      "format": "stl",
+      "size_bytes": 300284,
+      "sha256": "4ca29b50262cd039ff586a954eeb1a4ce8eef90154d9d757c41eca341a944786",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/meshes/Link2.glb",
+      "type": "mesh",
+      "format": "glb",
+      "size_bytes": 280944,
+      "sha256": "77a4887b07dec629c40ba6072a7ebb886bd0905e6bfcb55f9aa9052db745941a",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/meshes/Link3.STL",
+      "type": "mesh",
+      "format": "stl",
+      "size_bytes": 310684,
+      "sha256": "80a6ee9f369aa33c80a6f7ab95bf3edc666ce0d96606ef0ecd058c0e8af9eca2",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/meshes/Link3.glb",
+      "type": "mesh",
+      "format": "glb",
+      "size_bytes": 289296,
+      "sha256": "c782a586c4cabc15418ed9a848f1a8195c53b28c7ffcd5ec7cb6c12fc692bcbf",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/meshes/Link4.STL",
+      "type": "mesh",
+      "format": "stl",
+      "size_bytes": 437884,
+      "sha256": "42c589daee1f3aa217593d26d9b39bc45583797ce944c7714498e7c872ab85d9",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/meshes/Link4.glb",
+      "type": "mesh",
+      "format": "glb",
+      "size_bytes": 363720,
+      "sha256": "07408c64fbfbd8cbf33a9a7499edc3e6fa14125bf2cafe91cc677b69f3291c76",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/meshes/Link5.STL",
+      "type": "mesh",
+      "format": "stl",
+      "size_bytes": 727784,
+      "sha256": "8ae1644afaf22b2865b5e25b64f157128e5d476d19bcf6f8a2b96fff79788a5c",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/meshes/Link5.glb",
+      "type": "mesh",
+      "format": "glb",
+      "size_bytes": 544732,
+      "sha256": "3ed9f3677c94fb0e630662bb54721f4802ff4128d933e8dda3756a8ec289939d",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/meshes/Link6.STL",
+      "type": "mesh",
+      "format": "stl",
+      "size_bytes": 587484,
+      "sha256": "0559d5f43e11d6b294e1b72145b7acf631e1b96310ca399284b1f6161def67ae",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/meshes/Link6.glb",
+      "type": "mesh",
+      "format": "glb",
+      "size_bytes": 459900,
+      "sha256": "5cfff638066d0426cf64fa7e4b9628229643f33a3dc46914bf0112a1d8703d9e",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/meshes/Link7.STL",
+      "type": "mesh",
+      "format": "stl",
+      "size_bytes": 697884,
+      "sha256": "218662a82c53b83b7c5e8174282c7082ec2cf9febe7d306024316db6da6e8951",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/meshes/Link7.glb",
+      "type": "mesh",
+      "format": "glb",
+      "size_bytes": 736384,
+      "sha256": "e8b8f4c0a6f42ca45cd5d9cae1029024677036e6071caff1b30c94b31ead7556",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/meshes/base_link.STL",
+      "type": "mesh",
+      "format": "stl",
+      "size_bytes": 805284,
+      "sha256": "dc03229c73b4e877fdf34509677f8399bf4d0fbbb82589a7d57c0a8639c9c8a9",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/meshes/base_link.glb",
+      "type": "mesh",
+      "format": "glb",
+      "size_bytes": 639292,
+      "sha256": "bb132a7596cc29cab1dc982700df850fc0041f8e406a8629610a4dfe1f419da3",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/README.md",
+      "type": "documentation",
+      "format": "md",
+      "size_bytes": 4057,
+      "sha256": "8505e2cec28f3ee7d0361181cb7f8ed715aa5815e8518b72385d02640b9d63d2",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/mujoco.yaml",
+      "type": "simulation_config",
+      "format": "yaml",
+      "size_bytes": 182,
+      "sha256": "07a38d176698d0690dc9a6bd39dc9eed1804b7e605f46eb8f15b06a2060971de",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/scene.xml",
+      "type": "mjcf",
+      "format": "xml",
+      "size_bytes": 1326,
+      "sha256": "cb6462b1aba20cfd50e1335688fbf844f00c6c58c311c21a29fde5bd2e15deb3",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/techsoft_tc7_r3.xml",
+      "type": "mjcf",
+      "format": "xml",
+      "size_bytes": 11559,
+      "sha256": "7df6474fdfd07020895de2315460987cb541f5e783bf2e064418d3fbb4ce2cda",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/visual/Link1_jade.msh",
+      "type": "mesh",
+      "format": "msh",
+      "size_bytes": 295384,
+      "sha256": "f87d8170605d57350fec2316df799c178bb84dcba1662c12a25f8214f7dc0290",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/visual/Link1_porcelain.msh",
+      "type": "mesh",
+      "format": "msh",
+      "size_bytes": 89884,
+      "sha256": "f2d4b21364c45897e374eadab409b7de3d01d4c63a00d02d886602e9e47684c0",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/visual/Link1_seal.msh",
+      "type": "mesh",
+      "format": "msh",
+      "size_bytes": 95260,
+      "sha256": "ef8c22d92962790a1a73929acf5861774bc73e8afe48bd4ce9fe1b934a3b52ad",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/visual/Link2_jade.msh",
+      "type": "mesh",
+      "format": "msh",
+      "size_bytes": 60460,
+      "sha256": "98ad1206e4ce9312c2a180241e2a3c48532c224221098060633e201f9170ab1b",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/visual/Link2_porcelain.msh",
+      "type": "mesh",
+      "format": "msh",
+      "size_bytes": 97636,
+      "sha256": "9adb07c54736ead5b598f8bb99c480d9892a277418760929136d5d6cc137af64",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/visual/Link2_seal.msh",
+      "type": "mesh",
+      "format": "msh",
+      "size_bytes": 24880,
+      "sha256": "d9500adf73864cc67ccf2cabe9a74c6cb5e9688128a2b8dc94b201eddc49552c",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/visual/Link3_jade.msh",
+      "type": "mesh",
+      "format": "msh",
+      "size_bytes": 62896,
+      "sha256": "cb1dbfaa8728ec6b475edfb16a621ec0d8c59388b192b66b61b2c66734c0e632",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/visual/Link3_porcelain.msh",
+      "type": "mesh",
+      "format": "msh",
+      "size_bytes": 99064,
+      "sha256": "5bef11348b40ccc1d01072d0d58c46a00efdc1c0f02c66d26919f5bd05ded719",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/visual/Link3_seal.msh",
+      "type": "mesh",
+      "format": "msh",
+      "size_bytes": 28840,
+      "sha256": "727db208a8b8de75a35e4cd4b4b0a0e73bbf8d6366b13a28a912120bc657894a",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/visual/Link4_jade.msh",
+      "type": "mesh",
+      "format": "msh",
+      "size_bytes": 152860,
+      "sha256": "b7997f2ec7c35e1332fb6e8121c010088ecf24bd7e9eaf66300e8dec22ccd47f",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/visual/Link4_porcelain.msh",
+      "type": "mesh",
+      "format": "msh",
+      "size_bytes": 70072,
+      "sha256": "b2461716539cc5a0e157b550036df731c19947074d76bd2752a111377aaa6ece",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/visual/Link4_seal.msh",
+      "type": "mesh",
+      "format": "msh",
+      "size_bytes": 42772,
+      "sha256": "2e46eb8b95d8a1c3c0560117db257754c7d5699f75332092911a06bbbe64ab35",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/visual/Link5_jade.msh",
+      "type": "mesh",
+      "format": "msh",
+      "size_bytes": 274708,
+      "sha256": "32bbc1469108a1f3a845dfc566ba5fca46521571405b486527d3510761ca1204",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/visual/Link5_porcelain.msh",
+      "type": "mesh",
+      "format": "msh",
+      "size_bytes": 91912,
+      "sha256": "7f181299e697b7a6824413962a76764b890f9cb7ef06d72df3158a030eab19ae",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/visual/Link5_seal.msh",
+      "type": "mesh",
+      "format": "msh",
+      "size_bytes": 78316,
+      "sha256": "cec21c70999c03e25f60fb95c2d76790c7dd9fdeb8bf86952d053d7117a0cb18",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/visual/Link6_jade.msh",
+      "type": "mesh",
+      "format": "msh",
+      "size_bytes": 178276,
+      "sha256": "0188ef7dd13ef873f65276b5fa41f6c7a8e275b8d2b67fa3c10b4aa86fd9b121",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/visual/Link6_porcelain.msh",
+      "type": "mesh",
+      "format": "msh",
+      "size_bytes": 104188,
+      "sha256": "b3b7c8ec0da2b18f4f1e550cfeed70123f4887f8a6b6cc3f2105aefb7e638ddb",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/visual/Link6_seal.msh",
+      "type": "mesh",
+      "format": "msh",
+      "size_bytes": 77800,
+      "sha256": "5887d48924d24d14c8350f4181ceb5ac6d4e077472851049933ca67e4d803a29",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/visual/Link7_satin.msh",
+      "type": "mesh",
+      "format": "msh",
+      "size_bytes": 43636,
+      "sha256": "e1031a4a58043f6452a419c2e27b58f1a3132cbe4a4fe3e70b8322eb088da712",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/visual/Link7_seal.msh",
+      "type": "mesh",
+      "format": "msh",
+      "size_bytes": 19804,
+      "sha256": "0254d7637bb4ca5e841e6f58bddf25ca6fed2873a4c81e730786607d3948a74a",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/visual/Link7_socket.msh",
+      "type": "mesh",
+      "format": "msh",
+      "size_bytes": 31792,
+      "sha256": "ee09e4eee2c5e00addbbe721fffaaf7f0dd140550007c73514e086f0dd827179",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/visual/Link7_steel.msh",
+      "type": "mesh",
+      "format": "msh",
+      "size_bytes": 481600,
+      "sha256": "41439ec99876951da188771b155b70061b3bd189d4a4cce12ecbd7b0be3fff22",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/visual/Link7_turned.msh",
+      "type": "mesh",
+      "format": "msh",
+      "size_bytes": 17752,
+      "sha256": "d976ba8e5771eaa9e7494ed1551863c5793e37f1f5db439042a25aac1bd80658",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/visual/base_link_jade.msh",
+      "type": "mesh",
+      "format": "msh",
+      "size_bytes": 221980,
+      "sha256": "e4f27d246896e71851e0b726be2d6c2ad5b706476380186de52ceb5565a07ca0",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/visual/base_link_porcelain.msh",
+      "type": "mesh",
+      "format": "msh",
+      "size_bytes": 126736,
+      "sha256": "df9cf288a6db276b6f3810c20f7e9e9aae25a2ccb2a5debe2f0b3a8a70073f00",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/visual/base_link_seal.msh",
+      "type": "mesh",
+      "format": "msh",
+      "size_bytes": 124756,
+      "sha256": "b3cbb9c7de261aa5a8fce5591d8f5a6c34ce0d922886e6bb100492740e740b36",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/visual/base_link_socket.msh",
+      "type": "mesh",
+      "format": "msh",
+      "size_bytes": 23344,
+      "sha256": "65ddc78eeb09ce1303988ae319d74e486101cd5501f107c32c5527d1092a893f",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/mjcf/visual/base_link_steel.msh",
+      "type": "mesh",
+      "format": "msh",
+      "size_bytes": 29224,
+      "sha256": "afa695e041dc87081cd7a3f8d23681755b4665accd696eba6c2290515a135e16",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/preview/collision.png",
+      "type": "data",
+      "format": "png",
+      "size_bytes": 81445,
+      "sha256": "a4667e5b1de74b850702a0e23b9fbf3cf08670792e33e5154416b179f516a6af",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/preview/mujoco.png",
+      "type": "data",
+      "format": "png",
+      "size_bytes": 111294,
+      "sha256": "aa38be0ac00f6b8b6cb341487fc9d63fc0245e451e98e1631f4a8ad15bbbfaac",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/preview/tc7-r3.png",
+      "type": "data",
+      "format": "png",
+      "size_bytes": 1629189,
+      "sha256": "7065d85d93c1e6366c746f6694045529db9da7436d1c74e2ea2783d813daf1e3",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/preview/wrist.png",
+      "type": "data",
+      "format": "png",
+      "size_bytes": 1274927,
+      "sha256": "f1aa6e8570294fce0b634c4b57085e1775625fa1dba6aabdf8dbd7f74270472e",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/robot.urdf",
+      "type": "urdf",
+      "format": "urdf",
+      "size_bytes": 8007,
+      "sha256": "f8f52750cec50d68680d470fcb8d69013756044023b09e27bf1d8e76b0bfc058",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/robot.yaml",
+      "type": "robot_config",
+      "format": "yaml",
+      "size_bytes": 283,
+      "sha256": "1682915fa95749b75649e1ab2f6b34e6cd8efcecf891cbc4f7a46de4a9f28c5f",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/source/TK7io_eni.xml",
+      "type": "ethercat_eni",
+      "format": "xml",
+      "size_bytes": 192277,
+      "sha256": "3615b098174e0d5b9ca13ffe2e15ba133b76b136467a0fd020d530bae0c3b0c7",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/source/robot.urdf",
+      "type": "urdf",
+      "format": "urdf",
+      "size_bytes": 16995,
+      "sha256": "dc16e67f7c6431d512265da875834d293deb53cfdd749fed4074137bd48fdd8c",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/source/tc7_pdo.yaml",
+      "type": "configuration",
+      "format": "yaml",
+      "size_bytes": 10550,
+      "sha256": "3ed2a9e280057c6eedc799d62eba1952f485886414c105a235c7fc30c7084f88",
+      "resource": "config/robots/techsoft_tc7_r3"
+    },
+    {
+      "path": "config/robots/techsoft_tc7_r3/techsoft_tc7_r3.glb",
+      "type": "mesh",
+      "format": "glb",
+      "size_bytes": 3330696,
+      "sha256": "d4338b3837af03e9d5cdfdcb9f07a6c56e9acc2abf6344464ff2d687d56deee5",
+      "resource": "config/robots/techsoft_tc7_r3"
     },
     {
       "path": "config/scripts/README.md",

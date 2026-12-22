@@ -1,0 +1,161 @@
+# 从现场 v1 附件迁移。保留七站原始映射及空 SDO 列表，默认 PREOP。
+version: 2
+master:
+  id: 0
+  duration: 0
+  cycle: 1000  # μs
+  verbose: diagnostic
+  cpuidx: null
+  state: preop
+  dc: 'on'
+  preop_timeout_ms: 10000
+  state_timeout_ms: 60000
+  pdo_config_attempts: 5
+
+slaves:
+  - id: 0
+    name: Tech Drive
+    init_commands: []          # 可选；PREOP SDO 初始化列表，未填写时不额外写字典
+    dc_ref: true              # DC 参考时钟；启用 master.dc 时必须且只能有一个 true
+    rx_pdos:
+      - index: 0x1600
+        entries:
+          - {name: Control Word, index: 0x6040, sub_index: 0, bit_length: 16}
+          - {name: Mode of Operation, index: 0x6060, sub_index: 0, bit_length: 8}
+          - {name: Target Position, index: 0x607A, sub_index: 0, bit_length: 32}
+          - {name: Target Velocity, index: 0x60FF, sub_index: 0, bit_length: 32}
+          - {name: Target Torque, index: 0x6071, sub_index: 0, bit_length: 16}
+
+    tx_pdos:
+      - index: 0x1A00
+        entries:
+          - {name: Status Word, index: 0x6041, sub_index: 0, bit_length: 16}
+          - {name: Position Actual Value, index: 0x6064, sub_index: 0, bit_length: 32}
+          - {name: Velocity Actual Value, index: 0x606C, sub_index: 0, bit_length: 32}
+          - {name: Torque Actual Value, index: 0x6077, sub_index: 0, bit_length: 16}
+
+  - id: 1
+    name: Tech Drive
+    init_commands: []          # 可选；PREOP SDO 初始化列表，未填写时不额外写字典
+    dc_ref: false             # 非参考从站，也可省略此项；启用 DC 时仍参与同步
+    rx_pdos:
+      - index: 0x1600
+        entries:
+          - {name: Control Word, index: 0x6040, sub_index: 0, bit_length: 16}
+          - {name: Mode of Operation, index: 0x6060, sub_index: 0, bit_length: 8}
+          - {name: Target Position, index: 0x607A, sub_index: 0, bit_length: 32}
+          - {name: Target Velocity, index: 0x60FF, sub_index: 0, bit_length: 32}
+          - {name: Target Torque, index: 0x6071, sub_index: 0, bit_length: 16}
+
+    tx_pdos:
+      - index: 0x1A00
+        entries:
+          - {name: Status Word, index: 0x6041, sub_index: 0, bit_length: 16}
+          - {name: Position Actual Value, index: 0x6064, sub_index: 0, bit_length: 32}
+          - {name: Velocity Actual Value, index: 0x606C, sub_index: 0, bit_length: 32}
+          - {name: Torque Actual Value, index: 0x6077, sub_index: 0, bit_length: 16}
+
+  - id: 2
+    name: Tech Drive
+    init_commands: []          # 可选；PREOP SDO 初始化列表，未填写时不额外写字典
+    dc_ref: false             # 非参考从站，也可省略此项；启用 DC 时仍参与同步
+    rx_pdos:
+      - index: 0x1600
+        entries:
+          - {name: Control Word, index: 0x6040, sub_index: 0, bit_length: 16}
+          - {name: Mode of Operation, index: 0x6060, sub_index: 0, bit_length: 8}
+          - {name: Target Position, index: 0x607A, sub_index: 0, bit_length: 32}
+          - {name: Target Velocity, index: 0x60FF, sub_index: 0, bit_length: 32}
+          - {name: Target Torque, index: 0x6071, sub_index: 0, bit_length: 16}
+
+    tx_pdos:
+      - index: 0x1A00
+        entries:
+          - {name: Status Word, index: 0x6041, sub_index: 0, bit_length: 16}
+          - {name: Position Actual Value, index: 0x6064, sub_index: 0, bit_length: 32}
+          - {name: Velocity Actual Value, index: 0x606C, sub_index: 0, bit_length: 32}
+          - {name: Torque Actual Value, index: 0x6077, sub_index: 0, bit_length: 16}
+
+  - id: 3
+    name: Tech Drive
+    init_commands: []          # 可选；PREOP SDO 初始化列表，未填写时不额外写字典
+    dc_ref: false             # 非参考从站，也可省略此项；启用 DC 时仍参与同步
+    rx_pdos:
+      - index: 0x1600
+        entries:
+          - {name: Control Word, index: 0x6040, sub_index: 0, bit_length: 16}
+          - {name: Mode of Operation, index: 0x6060, sub_index: 0, bit_length: 8}
+          - {name: Target Position, index: 0x607A, sub_index: 0, bit_length: 32}
+          - {name: Target Velocity, index: 0x60FF, sub_index: 0, bit_length: 32}
+          - {name: Target Torque, index: 0x6071, sub_index: 0, bit_length: 16}
+
+    tx_pdos:
+      - index: 0x1A00
+        entries:
+          - {name: Status Word, index: 0x6041, sub_index: 0, bit_length: 16}
+          - {name: Position Actual Value, index: 0x6064, sub_index: 0, bit_length: 32}
+          - {name: Velocity Actual Value, index: 0x606C, sub_index: 0, bit_length: 32}
+          - {name: Torque Actual Value, index: 0x6077, sub_index: 0, bit_length: 16}
+
+  - id: 4
+    name: Tech Drive
+    init_commands: []          # 可选；PREOP SDO 初始化列表，未填写时不额外写字典
+    dc_ref: false             # 非参考从站，也可省略此项；启用 DC 时仍参与同步
+    rx_pdos:
+      - index: 0x1600
+        entries:
+          - {name: Control Word, index: 0x6040, sub_index: 0, bit_length: 16}
+          - {name: Mode of Operation, index: 0x6060, sub_index: 0, bit_length: 8}
+          - {name: Target Position, index: 0x607A, sub_index: 0, bit_length: 32}
+          - {name: Target Velocity, index: 0x60FF, sub_index: 0, bit_length: 32}
+          - {name: Target Torque, index: 0x6071, sub_index: 0, bit_length: 16}
+
+    tx_pdos:
+      - index: 0x1A00
+        entries:
+          - {name: Status Word, index: 0x6041, sub_index: 0, bit_length: 16}
+          - {name: Position Actual Value, index: 0x6064, sub_index: 0, bit_length: 32}
+          - {name: Velocity Actual Value, index: 0x606C, sub_index: 0, bit_length: 32}
+          - {name: Torque Actual Value, index: 0x6077, sub_index: 0, bit_length: 16}
+
+  - id: 5
+    name: Tech Drive
+    init_commands: []          # 可选；PREOP SDO 初始化列表，未填写时不额外写字典
+    dc_ref: false             # 非参考从站，也可省略此项；启用 DC 时仍参与同步
+    rx_pdos:
+      - index: 0x1600
+        entries:
+          - {name: Control Word, index: 0x6040, sub_index: 0, bit_length: 16}
+          - {name: Mode of Operation, index: 0x6060, sub_index: 0, bit_length: 8}
+          - {name: Target Position, index: 0x607A, sub_index: 0, bit_length: 32}
+          - {name: Target Velocity, index: 0x60FF, sub_index: 0, bit_length: 32}
+          - {name: Target Torque, index: 0x6071, sub_index: 0, bit_length: 16}
+
+    tx_pdos:
+      - index: 0x1A00
+        entries:
+          - {name: Status Word, index: 0x6041, sub_index: 0, bit_length: 16}
+          - {name: Position Actual Value, index: 0x6064, sub_index: 0, bit_length: 32}
+          - {name: Velocity Actual Value, index: 0x606C, sub_index: 0, bit_length: 32}
+          - {name: Torque Actual Value, index: 0x6077, sub_index: 0, bit_length: 16}
+
+  - id: 6
+    name: Tech Drive
+    init_commands: []          # 可选；PREOP SDO 初始化列表，未填写时不额外写字典
+    dc_ref: false             # 非参考从站，也可省略此项；启用 DC 时仍参与同步
+    rx_pdos:
+      - index: 0x1600
+        entries:
+          - {name: Control Word, index: 0x6040, sub_index: 0, bit_length: 16}
+          - {name: Mode of Operation, index: 0x6060, sub_index: 0, bit_length: 8}
+          - {name: Target Position, index: 0x607A, sub_index: 0, bit_length: 32}
+          - {name: Target Velocity, index: 0x60FF, sub_index: 0, bit_length: 32}
+          - {name: Target Torque, index: 0x6071, sub_index: 0, bit_length: 16}
+
+    tx_pdos:
+      - index: 0x1A00
+        entries:
+          - {name: Status Word, index: 0x6041, sub_index: 0, bit_length: 16}
+          - {name: Position Actual Value, index: 0x6064, sub_index: 0, bit_length: 32}
+          - {name: Velocity Actual Value, index: 0x606C, sub_index: 0, bit_length: 32}
+          - {name: Torque Actual Value, index: 0x6077, sub_index: 0, bit_length: 16}

@@ -10,6 +10,7 @@
 | [app_rcm.yaml](app_rcm.yaml) | RCM 仿真 App 配置 | `robots/rcm/robot.yaml`、`devices/rcm_sim/device.yaml` |
 | [robots/gsr/ecm.yaml](robots/gsr/ecm.yaml) | GSR 型号 ECM 配置 | `master` 结构，引用同目录的 `eni7s.xml` |
 | [robots/gsr/igh.yaml](robots/gsr/igh.yaml) | GSR 型号 IgH v2 配置 | 含八个从站的 PDO 与初始化参数 |
+| [robots/techsoft_tc7_r3/robot.yaml](robots/techsoft_tc7_r3/robot.yaml) | 泰科 TC7-R3，默认七站 IgH v2 | ECM 切换时同时更换硬件映射，见[型号说明](robots/techsoft_tc7_r3/README.md) |
 | [user.yaml](user.yaml) | App 唯一用户差量模板 | 空映射，继承基础文件 |
 | [identified_impedance.yaml](identified_impedance.yaml) | 辨识模型阻抗控制专项模板 | 七轴数组示例，结果路径含待填写的 `<run>` |
 

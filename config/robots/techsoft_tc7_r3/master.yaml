@@ -1,0 +1,5 @@
+# 仅供支持 MuJoCo 后端的 App 连接仿真器。启动文件为 mjcf/mujoco.yaml。
+master:
+  id: 0
+  cycle: 1000  # μs
+  state: op
